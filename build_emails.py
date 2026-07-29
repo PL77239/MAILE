@@ -73,10 +73,14 @@ GLUE_TLDS = (
     "com|pl|eu|de|ru|net|md|lv|sk|cz|ro|it|su|biz|info|org|online|"
     "fashion|moda|store|photo|gallery|expert|moscow|ws|home|waw|lublin|by|ua|fr|uk"
 )
-# A TLD immediately followed by text that leads into another "@" == two glued
-# e-mails; insert a space so both can be recovered.
+# Two e-mails glued with no separator look like "user@host.tldnext@host2.tld".
+# Only split at a ".tld" that is part of a *domain* (i.e. an "@" precedes it in
+# the same run) and is immediately followed by the start of another address.
+# Anchoring on the leading "@" avoids false hits on a TLD that merely appears
+# inside a local part (e.g. "pawel.czelusniak@aldi.pl" must stay intact).
 GLUE_RE = re.compile(
-    r"(\.(?:" + GLUE_TLDS + r"))(?=[A-Za-z0-9][A-Za-z0-9._%+\-]{0,40}@)"
+    r"(@[A-Za-z0-9\-]+(?:\.[A-Za-z0-9\-]+)*\.(?:" + GLUE_TLDS + r"))"
+    r"(?=[A-Za-z0-9][A-Za-z0-9._%+\-]{0,40}@)"
 )
 
 
@@ -142,14 +146,22 @@ def collect(keyword):
     return sorted(files), valid, suspicious
 
 
+def domain_key(addr):
+    """Sort by domain first so every address sharing a domain sits together
+    (e.g. all @ccc.eu in one block), then by the local part."""
+    local, _, domain = addr.rpartition("@")
+    return (domain, local)
+
+
 def write_xlsx(out_path, valid, suspicious, source_files):
     wb = Workbook()
     ws = wb.active
     ws.title = "Emails"
-    ws.append(["E-mail"])
-    for addr in sorted(valid):
-        ws.append([addr])
+    ws.append(["E-mail", "Domena"])
+    for addr in sorted(valid, key=domain_key):
+        ws.append([addr, addr.rpartition("@")[2]])
     ws.column_dimensions["A"].width = 45
+    ws.column_dimensions["B"].width = 28
 
     ws2 = wb.create_sheet("Do sprawdzenia")
     ws2.append(["Podejrzany wpis (brak domeny / .com / .pl lub błąd)"])
