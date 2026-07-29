@@ -12,6 +12,7 @@ import glob
 import re
 
 from openpyxl import load_workbook, Workbook
+from openpyxl.styles import Border, Side, Font, PatternFill, Alignment
 from docx import Document
 from odf.opendocument import load as odf_load
 from odf.table import Table, TableRow, TableCell
@@ -153,13 +154,50 @@ def domain_key(addr):
     return (domain, local)
 
 
+def is_ru(addr):
+    return addr.rpartition("@")[2].endswith(".ru")
+
+
+HEADER_FILL = PatternFill("solid", fgColor="D9E1F2")
+SECTION_FILL = PatternFill("solid", fgColor="FCE4D6")
+RU_SECTION_FILL = PatternFill("solid", fgColor="E2EFDA")
+THICK_TOP = Border(top=Side(style="thick", color="C00000"))
+
+
 def write_xlsx(out_path, valid, suspicious, source_files):
     wb = Workbook()
     ws = wb.active
     ws.title = "Emails"
+
+    # header
     ws.append(["E-mail", "Domena"])
-    for addr in sorted(valid, key=domain_key):
-        ws.append([addr, addr.rpartition("@")[2]])
+    for c in ws[1]:
+        c.font = Font(bold=True)
+        c.fill = HEADER_FILL
+
+    other = sorted((a for a in valid if not is_ru(a)), key=domain_key)
+    ru = sorted((a for a in valid if is_ru(a)), key=domain_key)
+
+    def section(label, addrs, fill, top_border=False):
+        row = ws.max_row + 1
+        for col in (1, 2):
+            cell = ws.cell(row=row, column=col)
+            cell.fill = fill
+            if top_border:
+                cell.border = THICK_TOP
+        cell = ws.cell(row=row, column=1, value=label)
+        cell.font = Font(bold=True)
+        cell.alignment = Alignment(horizontal="left")
+        ws.merge_cells(start_row=row, start_column=1, end_row=row, end_column=2)
+        for addr in addrs:
+            ws.append([addr, addr.rpartition("@")[2]])
+
+    section("POLSKI — .pl / .com i pozostale (mail po polsku)", other, SECTION_FILL)
+
+    if ru:
+        # thick red line + header divide the two language groups
+        section("ANGIELSKI — .ru (mail po angielsku)", ru, RU_SECTION_FILL, top_border=True)
+
     ws.column_dimensions["A"].width = 45
     ws.column_dimensions["B"].width = 28
 
