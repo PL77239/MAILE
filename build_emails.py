@@ -154,8 +154,22 @@ def domain_key(addr):
     return (domain, local)
 
 
-def is_ru(addr):
-    return addr.rpartition("@")[2].endswith(".ru")
+# Foreign (non-Polish) country-code / regional TLDs -> English mailing.
+# .pl and generic gTLDs used by Polish firms (.com, .eu, .net, .store,
+# .fashion, .pro, .shop, .info, .biz, .expert, .moda ...) stay in the Polish
+# block, per the rule "Polish goes to .pl and .com".
+ENGLISH_TLDS = {
+    "ru", "su", "moscow", "cz", "de", "it", "ro", "sk", "lv", "md", "ua", "by",
+    "fr", "uk", "lt", "ee", "es", "pt", "nl", "be", "ch", "at", "hu", "dk",
+    "se", "no", "fi", "gr", "cn", "jp", "kz", "am", "ge", "az", "kg", "uz",
+    "tj", "tm", "lu", "ie", "cy", "mt", "hr", "si", "rs", "ba", "mk", "bg",
+    "tr", "il", "ae",
+}
+
+
+def is_english(addr):
+    tld = addr.rpartition("@")[2].rsplit(".", 1)[-1]
+    return tld in ENGLISH_TLDS
 
 
 HEADER_FILL = PatternFill("solid", fgColor="D9E1F2")
@@ -175,8 +189,8 @@ def write_xlsx(out_path, valid, suspicious, source_files):
         c.font = Font(bold=True)
         c.fill = HEADER_FILL
 
-    other = sorted((a for a in valid if not is_ru(a)), key=domain_key)
-    ru = sorted((a for a in valid if is_ru(a)), key=domain_key)
+    other = sorted((a for a in valid if not is_english(a)), key=domain_key)
+    ru = sorted((a for a in valid if is_english(a)), key=domain_key)
 
     def section(label, addrs, fill, top_border=False):
         row = ws.max_row + 1
@@ -192,11 +206,16 @@ def write_xlsx(out_path, valid, suspicious, source_files):
         for addr in addrs:
             ws.append([addr, addr.rpartition("@")[2]])
 
-    section("POLSKI — .pl / .com i pozostale (mail po polsku)", other, SECTION_FILL)
+    section("POLSKI — .pl / .com / .eu i pozostale (mail po polsku)", other, SECTION_FILL)
 
     if ru:
         # thick red line + header divide the two language groups
-        section("ANGIELSKI — .ru (mail po angielsku)", ru, RU_SECTION_FILL, top_border=True)
+        section(
+            "ANGIELSKI — .ru / .cz i inne zagraniczne (mail po angielsku)",
+            ru,
+            RU_SECTION_FILL,
+            top_border=True,
+        )
 
     ws.column_dimensions["A"].width = 45
     ws.column_dimensions["B"].width = 28
