@@ -1,0 +1,65 @@
+{
+  "source_pdf": "maile_targi_ptakfashion.pdf",
+  "criteria": "Company must offer leather apparel (clothing such as jackets/coats/leather garments) in store or current offer. Exclude underwear, socks, shirts-only, BHP/uniforms, eco-leather/faux-only, footwear/accessories-only, and unclear free-mail contacts.",
+  "stats": {
+    "unique_emails_extracted": 278,
+    "company_domains_checked": 196,
+    "qualified_companies": 9
+  },
+  "companies": [
+    {
+      "name": "Ochnik",
+      "emails": ["anna.boryn@ochnik.com", "b2b@ochnik.com", "daniel.karas@ochnik.com", "marketing@ochnik.com", "sekretariat@ochnik.com"],
+      "website": "https://ochnik.com",
+      "evidence": "Kurtki skórzane / odzież skórzana / kożuchy categories; natural sheep leather jackets."
+    },
+    {
+      "name": "Giacomo Conti",
+      "emails": ["m.borowska@giacomo.pl", "produkcja@giacomo.pl", "sekretariat@giacomo.pl"],
+      "website": "https://giacomo.pl",
+      "evidence": "Dedicated kurtki-skorzane category; lamb/sheep leather jackets in store."
+    },
+    {
+      "name": "Taranko",
+      "emails": ["marta.paprota@taranko.com", "ola.czajkowska@taranko.com", "taranko@taranko.com"],
+      "website": "https://taranko.com",
+      "evidence": "Natural leather and suede jackets listed as 100% skóra."
+    },
+    {
+      "name": "Pawo",
+      "emails": ["drekowska@pawo.pl"],
+      "website": "https://sklep.pawo.pl",
+      "evidence": "ROB/RENO men's jackets: 100% skóra jagnięca, Genuine Leather."
+    },
+    {
+      "name": "VRG / Vistula",
+      "emails": ["julia.szczelina@vrg.pl", "monika.nycz@vrg.pl"],
+      "website": "https://vistula.pl",
+      "evidence": "Vistula leather jackets in natural sheep/leather (100% skóra)."
+    },
+    {
+      "name": "Answear",
+      "emails": ["marketing@answear.com"],
+      "website": "https://answear.com",
+      "evidence": "Answear.LAB and marketplace leather jackets in natural leather."
+    },
+    {
+      "name": "Magda Butrym",
+      "emails": ["pr@magdabutrym.com", "wholesale@magdabutrym.com"],
+      "website": "https://magdabutrym.com",
+      "evidence": "Designer sheep-leather jackets/coats in collections and retail."
+    },
+    {
+      "name": "Deni Cler",
+      "emails": ["denicler@denicler.eu", "m.gasiorek-mosiolek@denicler.eu"],
+      "website": "https://denicler.eu",
+      "evidence": "Deni Cler Milano leather jackets (100% skóra) in retail channels."
+    },
+    {
+      "name": "Digel",
+      "emails": ["digel@digel.pl"],
+      "website": "https://digel.pl",
+      "evidence": "Official Digel collection statement: leather and suede outerwear, incl. suede jacket."
+    }
+  ]
+}

@@ -1,0 +1,4020 @@
+[
+  {
+    "domain": "abitofashion.pl",
+    "name": "Abitofashion",
+    "emails": [
+      "biuro@abitofashion.pl"
+    ],
+    "website": "https://abitofashion.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "aliasmegasklep.pl",
+    "name": "Aliasmegasklep",
+    "emails": [
+      "sklep@aliasmegasklep.pl"
+    ],
+    "website": "https://aliasmegasklep.pl",
+    "source": "domain",
+    "verdict": "include",
+    "reason": "Search evidence of leather apparel",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "AliasOutlet – markowe sukienki, żakiety i moda damska online",
+        "href": "https://aliasoutlet.com/",
+        "body": "czarna pikowana kurtka damska z kapturem – lekko ocieplana RU YI XUE Cena promocyjna 127,20 zł Cena regularna: 159,00 złDamska kurtka pikowana kremowa z kapturem – lekko ocieplana "
+      },
+      {
+        "title": "Nowości - AliasOutlet.com",
+        "href": "https://aliasoutlet.com/pl/new",
+        "body": "Damska kurtka pikowana kremowa z kapturem – lekko ocieplana RU YI XUE 127,20 zł 159,00 zł -20%"
+      },
+      {
+        "title": "AliasMegaSklep, odzież damska,torebki skórzane,sukienki,płaszcze ...",
+        "href": "https://katalog.bajery.pl/aliasmegasklep-odziez-damskatorebki-skorzanesukienkiplaszczegorsetyoutlet,w,60412.html",
+        "body": "Garsonki, żakiety, sukienki, spódnice, kurtki, płaszcze, odzież lniana i bawełniana, galanteria skórzana. Odzież polska po niskich …"
+      },
+      {
+        "title": "kurtka skórzana damska - Ubrania damskie w dobrej cenie - OLX",
+        "href": "https://www.olx.pl/moda/ubrania-damskie/q-kurtka-skórzana-damska/",
+        "body": "Jul 3, 2026 · Aktualne ogłoszenia w całej Polsce: kurtka skórzana damska ️ sprawdź oferty w kategorii Ubrania damskie i kupuj …"
+      }
+    ]
+  },
+  {
+    "domain": "ancoracollection.pl",
+    "name": "Ancoracollection",
+    "emails": [
+      "ptak@ancoracollection.pl"
+    ],
+    "website": "https://ancoracollection.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Georgia Code § 29-2-9 (2024) - Definitions :: 2024 Georgia Code :: U.…",
+        "href": "https://law.justia.com/codes/georgia/title-29/chapter-2/article-1/part-4/section-29-2-9/",
+        "body": "As used in this part, the term: (1) \"Designating individual\" means a parent or guardian who appoints a standby guardian. A designating …"
+      },
+      {
+        "title": "Georgia Code Title 29. Guardian and Ward § 29-2-9 | FindLaw",
+        "href": "https://codes.findlaw.com/ga/title-29-guardian-and-ward/ga-code-sect-29-2-9/",
+        "body": "Mar 28, 2024 · (2) “ Health care professional ” means a person licensed to practice medicine under Chapter 34 of Title 43 or a person …"
+      },
+      {
+        "title": "Georgia Code Title 29 (2024) - GUARDIAN AND WARD - Justia Law",
+        "href": "https://law.justia.com/codes/georgia/title-29/",
+        "body": "Oct 29, 2011 · Justia › U.S. Law › U.S. Codes and Statutes › Georgia Code › 2024 CODE OF GEORGIA › Title 29 - GUARDIAN AND WARD …"
+      },
+      {
+        "title": "Legislation Search - Georgia General Assembly",
+        "href": "https://www.legis.ga.gov/search",
+        "body": "The General Assembly consists of two chambers, the House of Representatives and the Senate."
+      }
+    ]
+  },
+  {
+    "domain": "andre.krakow.pl",
+    "name": "Andre",
+    "emails": [
+      "andre@andre.krakow.pl"
+    ],
+    "website": "https://andre.krakow.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "André - Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/André",
+        "body": "André — sometimes transliterated as Andre — is the French and Portuguese form corresponding to the English name …"
+      },
+      {
+        "title": "André the Giant - Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/André_the_Giant",
+        "body": "André René Roussimoff (French: [ɑ̃dʁe ʁəne ʁusimɔf]; 19 May 1946 – 28 January 1993), known professionally as André the Giant, …"
+      },
+      {
+        "title": "André | Shoes & Fashion Women, Men",
+        "href": "https://www.andre.fr/en",
+        "body": "The collections of the French shoemaker André are renowned for their style and quality, offering shoes for the whole …"
+      },
+      {
+        "title": "André – Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/André",
+        "body": "André ist ein männlicher Vorname, der auch als Familienname vorkommt. André ist die französische sowie die portugiesische …"
+      }
+    ]
+  },
+  {
+    "domain": "angella.com.pl",
+    "name": "Angella",
+    "emails": [
+      "sklep@angella.com.pl"
+    ],
+    "website": "https://angella.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "artdress.com.pl",
+    "name": "Artdress",
+    "emails": [
+      "info@artdress.com.pl"
+    ],
+    "website": "https://artdress.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "aurapoland.com",
+    "name": "Aurapoland",
+    "emails": [
+      "wspolpraca@aurapoland.com"
+    ],
+    "website": "https://aurapoland.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "aurex.pl",
+    "name": "Aurex",
+    "emails": [
+      "aurex@aurex.pl"
+    ],
+    "website": "https://aurex.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "avacore.pl",
+    "name": "Avacore",
+    "emails": [
+      "sales@avacore.pl"
+    ],
+    "website": "https://avacore.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "AVAcore Technologies | Patient Warming & Pain Management Devices",
+        "href": "https://www.avacore.com/",
+        "body": "AVAcore Technologies, Inc. is a medical device company dedicated to developing paradigm changing thermo-regulation systems …"
+      },
+      {
+        "title": "Homepage | EviCore by Evernorth",
+        "href": "https://www.evicore.com/",
+        "body": "EviCore by Evernorth is helping make health care more affordable and accessible by guiding members to high-quality, in-network, …"
+      },
+      {
+        "title": "About Us | AVAcore Technologies",
+        "href": "https://www.avacore.com/about-1",
+        "body": "Oct 15, 2024 · AVAcore Technologies, Inc. is a medical device company dedicated to developing paradigm changing thermo …"
+      },
+      {
+        "title": "Provider's Hub | EviCore by Evernorth",
+        "href": "https://www.evicore.com/provider",
+        "body": "EviCore offers providers easy access to clinical guidelines and online educational resources that guides them towards appropriate care."
+      }
+    ]
+  },
+  {
+    "domain": "avalonsportswear.com.pl",
+    "name": "Avalonsportswear",
+    "emails": [
+      "avalon@avalonsportswear.com.pl"
+    ],
+    "website": "https://avalonsportswear.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Computers, Monitors & Technology Solutions | Dell USA",
+        "href": "https://www.dell.com/en-us?msockid=28d31691190963bf0304013b185062bb",
+        "body": "Dell provides technology solutions, services & support. Buy Laptops, Touch Screen PCs, Desktops, Servers, Storage, Monitors, Gaming & Accessories"
+      },
+      {
+        "title": "Support Home | Dell US",
+        "href": "https://www.dell.com/support/home/en-us?msockid=28d31691190963bf0304013b185062bb",
+        "body": "Get support for your Dell product with free diagnostic tests, drivers, downloads, how-to articles, videos, FAQs and community forums. Or speak with a Dell technical expert by phone"
+      },
+      {
+        "title": "Support Home | Dell US",
+        "href": "https://www.dell.com/support/home/en-us?app=drivers&msockid=28d31691190963bf0304013b185062bb",
+        "body": "I can help you with questions about Dell products and services. I use AI to process your questions and generate answers, and our interaction is monitored and recorded."
+      },
+      {
+        "title": "Dell Technologies Official Site | Dell India",
+        "href": "https://www.dell.com/en-in?msockid=28d31691190963bf0304013b185062bb",
+        "body": "Visit Dell.com to see our technology solutions, services & support. Find our Premier Login, find a Dell Partner, or Book a Sales call today."
+      }
+    ]
+  },
+  {
+    "domain": "aventura.com.pl",
+    "name": "Aventura",
+    "emails": [
+      "aventura@aventura.com.pl"
+    ],
+    "website": "https://aventura.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Aventura",
+        "href": "https://www.aventuraannarbor.com/",
+        "body": "Live music, outdoor paella, happy hour bites, and 25% off porrón service on the Aventura patio. Walk-ins welcome!"
+      },
+      {
+        "title": "Aventura (band) - Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Aventura_(band)",
+        "body": "Aventura is one of the most internationally recognized Latin groups of the last two decades and frequently refer to themselves as \"K.O.B.\", or \"Kings of Bachata\"."
+      },
+      {
+        "title": "Aventura, FL | Official Website",
+        "href": "http://cityofaventura.com/",
+        "body": "Join our Commission Meetings! Going us in our Commission Chambers the first Tuesday of every month for our City Commission Meetings. The Office of the Supervisor of Elections is re"
+      },
+      {
+        "title": "Aventura - YouTube",
+        "href": "https://www.youtube.com/@Aventura/videos",
+        "body": "The official channel for your favorite bachata band, Aventura. Subscribe here to watch original videos, live performances, and official music videos featurin..."
+      }
+    ]
+  },
+  {
+    "domain": "bci.pl",
+    "name": "Bci",
+    "emails": [
+      "orientbiuro@bci.pl"
+    ],
+    "website": "https://bci.pl",
+    "source": "domain",
+    "verdict": "maybe",
+    "reason": "Leather apparel terms found but weak company match",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Buneri - Skórzane kurtki premium – styl z prawdziwej skóry",
+        "href": "https://buneri.pl/",
+        "body": "Buneri oferuje luksusowe kurtki ze 100% skóry naturalnej, ręcznie szyte. Styl i trwałość z darmową dostawą, dla kobiet i mężczyzn."
+      },
+      {
+        "title": "Kurtki skórzane męskie - kolekcja 2026 | Giacomo Conti",
+        "href": "https://giacomo.pl/kurtki-skorzane.html",
+        "body": "Kurtki skórzane męskie Modne kurtki skórzane na każdą porę roku. Zobacz i wybierz swój idealny model! Stylowa skórzana kurtka - Twój sposób na idealną stylizację zarówno casualową,"
+      },
+      {
+        "title": "Skórzane kurtki damskie | ZARA Polska",
+        "href": "https://www.zara.com/pl/pl/kobieta-kurtki-skorzane-l1589.html",
+        "body": "Kurtka skórzana to oryginalny element garderoby. Nasza oferta kurtek skórzanych dla kobiet obejmuje kurtki typu biker, bomber i eleganckie w odcieniach brązu, bieli i czerwieni ora"
+      },
+      {
+        "title": "Kurtka skórzana 100% z prawdziwej skóry – styl i trwałość",
+        "href": "https://buneri.pl/product-category/kurtka-skorzana/",
+        "body": "Ekskluzywna kurtka skórzana wykonana w 100% z prawdziwej skóry. Połączenie elegancji, komfortu i najwyższej jakości. kurtka skórzana 100% prawdziwa skóra"
+      }
+    ]
+  },
+  {
+    "domain": "bicotone.pl",
+    "name": "Bicotone",
+    "emails": [
+      "kontakt@bicotone.pl"
+    ],
+    "website": "https://bicotone.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "bloom.com.pl",
+    "name": "Bloom",
+    "emails": [
+      "biuro@bloom.com.pl"
+    ],
+    "website": "https://bloom.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Bloom Nutrition | Health and Wellness Supplements for Women",
+        "href": "https://bloomnu.com/",
+        "body": "Bloom Nutrition provides health and wellness supplements for women, with high quality ingredients to support energy, gut health and …"
+      },
+      {
+        "title": "Bloom Marijuana Dispensaries | Recreational & Medical",
+        "href": "https://bloommarijuana.com/",
+        "body": "Bloom Cannabis was founded in 2014 by siblings Nicole Stark and William Hollander alongside their father Nate Hollander and family friend …"
+      },
+      {
+        "title": "Akron Dispensary | Bloom Cannabis | Recreational & Medical",
+        "href": "https://bloommarijuana.com/oh/akron-dispensary",
+        "body": "Visit Bloom Akron Dispensary for the best marijuana flower and edibles. Serving Summit County, Cuyahoga Falls, and Stow. Shop …"
+      },
+      {
+        "title": "Sparkling Energy Drinks | Bloom Nutrition",
+        "href": "https://bloomnu.com/products/sparkling-energy",
+        "body": "Bloom into your best self with our sparkling energy drinks! Made with zero sugar, natural caffeine^, and good-for-you ingredients, each …"
+      }
+    ]
+  },
+  {
+    "domain": "blueshadow.pl",
+    "name": "Blueshadow",
+    "emails": [
+      "marketing@blueshadow.pl"
+    ],
+    "website": "https://blueshadow.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "cdrl.pl",
+    "name": "CDRL",
+    "emails": [
+      "lukasz.wawrzyniak@cdrl.pl"
+    ],
+    "website": "https://cdrl.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "centrpol.com.pl",
+    "name": "Centrpol",
+    "emails": [
+      "biuro@centrpol.com.pl"
+    ],
+    "website": "https://centrpol.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "chattier.pl",
+    "name": "Chattier",
+    "emails": [
+      "chattier@chattier.pl"
+    ],
+    "website": "https://chattier.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "chmielus.pl",
+    "name": "Chmielus",
+    "emails": [
+      "malgorzata@chmielus.pl"
+    ],
+    "website": "https://chmielus.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "clematis.pl",
+    "name": "Clematis",
+    "emails": [
+      "biuro@clematis.pl"
+    ],
+    "website": "https://clematis.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "clickfashion.pl",
+    "name": "Clickfashion",
+    "emails": [
+      "biuro@clickfashion.pl"
+    ],
+    "website": "https://clickfashion.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "cmd.com.pl",
+    "name": "Cmd",
+    "emails": [
+      "cmd@cmd.com.pl"
+    ],
+    "website": "https://cmd.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "walmart_RX - Reddit",
+        "href": "https://www.reddit.com/r/walmart_RX/",
+        "body": "Walmart Increasing Pharmacist Pay for Extra Hours Worked Effective April 20th pharmacists are getting an extra $10 per hour for …"
+      },
+      {
+        "title": "/r/publix : where posting is a pleasure! - Reddit",
+        "href": "https://www.reddit.com/r/publix/",
+        "body": "Dec 9, 2010 · Don't publish private/identifying information about an associate without their knowledge or permission. (Store number, …"
+      },
+      {
+        "title": "Walmart Ruger 10/22 vs. Gunshop Ruger 10/22",
+        "href": "https://www.northeastshooters.com/xen/threads/walmart-ruger-10-22-vs-gunshop-ruger-10-22.52707/",
+        "body": "Jan 9, 2009 · Walmart firearm are the same as those from any other place - firearm companies aren't going to lessen thier products …"
+      },
+      {
+        "title": "What WalMart still sells guns???? - Northeastshooters.com Forums",
+        "href": "https://www.northeastshooters.com/xen/threads/what-walmart-still-sells-guns.52528/",
+        "body": "Jan 8, 2009 · The WalMart in Hudson, NH has long guns for sale. Just how willing they are to sell to Massachusetts residents …"
+      }
+    ]
+  },
+  {
+    "domain": "cocomore.pl",
+    "name": "Cocomore",
+    "emails": [
+      "mariusz.gala@cocomore.pl",
+      "sklep@cocomore.pl"
+    ],
+    "website": "https://cocomore.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "coki.pl",
+    "name": "Coki",
+    "emails": [
+      "coki@coki.pl"
+    ],
+    "website": "https://coki.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "comen.pl",
+    "name": "Comen",
+    "emails": [
+      "comen@comen.pl"
+    ],
+    "website": "https://comen.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "COMEN Medical: Leading Medical Equipment & Device Manufacturer",
+        "href": "https://en.comen.com/",
+        "body": "COMEN is a global medical equipment manufacturer specializing in Patient Monitoring, NICU & ICU solutions. Providing advanced …"
+      },
+      {
+        "title": "productssolutions | COMEN Medical",
+        "href": "https://en.comen.com/products&solutions",
+        "body": "COMEN Medical - productssolutions Ventilator High Flow Oxygen Therapy Humidifier Anesthesia Machine Endoscopy Defibrillator …"
+      },
+      {
+        "title": "Comen - LinkedIn",
+        "href": "https://www.linkedin.com/company/shenzhen-comen",
+        "body": "Comen has always adhered to the philosophy of \"All for the end users,\" focusing on technological innovation."
+      },
+      {
+        "title": "COMEN -",
+        "href": "https://abukrm-med.com/index.php/comen/",
+        "body": "Comen’s R&D center is comprised of five departments: software, hardware, algorithms, machinery, and industrial design. With a …"
+      }
+    ]
+  },
+  {
+    "domain": "conmar.pl",
+    "name": "Conmar",
+    "emails": [
+      "info@conmar.pl"
+    ],
+    "website": "https://conmar.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "coolme.pl",
+    "name": "Coolme",
+    "emails": [
+      "sklep@coolme.pl"
+    ],
+    "website": "https://coolme.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "cottonmania.pl",
+    "name": "Cottonmania",
+    "emails": [
+      "poznan@cottonmania.pl"
+    ],
+    "website": "https://cottonmania.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "MSN | Personalized News, Top Headlines, Live Updates and more",
+        "href": "https://www.msn.com/",
+        "body": "Access personalized news, weather, sports, money, travel, entertainment, gaming, and video content on MSN."
+      },
+      {
+        "title": "MS NOW (formerly MSNBC) - US News Today | Breaking News",
+        "href": "https://www.ms.now/",
+        "body": "MS NOW (formerly MSNBC): Breaking news and the latest headlines today. Get daily updates from local reporters plus world …"
+      },
+      {
+        "title": "MSN - Facebook",
+        "href": "https://www.facebook.com/msn/",
+        "body": "MSN. 5,577,500 likes · 12,590 talking about this. Information and Inspiration from thousands of global brands, all in one place."
+      },
+      {
+        "title": "Get to know MSN | Microsoft MSN",
+        "href": "https://explore.microsoft.com/en-us/msn",
+        "body": "MSN.com is ready for you on any browser - Safari, Chrome, and more. Log in to MSN.com with your Microsoft account to …"
+      }
+    ]
+  },
+  {
+    "domain": "crossjeans.pl",
+    "name": "Cross Jeans",
+    "emails": [
+      "info@crossjeans.pl"
+    ],
+    "website": "https://crossjeans.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "daga.net.pl",
+    "name": "Daga",
+    "emails": [
+      "biuro@daga.net.pl"
+    ],
+    "website": "https://daga.net.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Daga (wrestler) - Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Daga_(wrestler)",
+        "body": "Miguel Ángel Olivo Castro (born June 19, 1988) is a Mexican professional wrestler. He is signed to Lucha Libre AAA Worldwide, where …"
+      },
+      {
+        "title": "Home - Democratic Attorneys General Association",
+        "href": "https://dems.ag/",
+        "body": "3 days ago · The Democratic Attorneys General Association provides political and policy support to Democratic State Attorneys General …"
+      },
+      {
+        "title": "Democratic Attorneys General Association - Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Democratic_Attorneys_General_Association",
+        "body": "The Democratic Attorneys General Association (DAGA) is a United States national political advocacy group that focuses on electing …"
+      },
+      {
+        "title": "About DAGA - Democratic Attorneys General Association",
+        "href": "https://dems.ag/about-daga/",
+        "body": "The Democratic Attorneys General Association (DAGA) is the only committee solely dedicated to electing and supporting Democratic …"
+      }
+    ]
+  },
+  {
+    "domain": "dagonsklep.pl",
+    "name": "Dagon",
+    "emails": [
+      "biuro@dagonsklep.pl"
+    ],
+    "website": "https://dagonsklep.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Anmelden bei Hotmail | Microsoft Support",
+        "href": "https://support.microsoft.com/de-de/accounts-billing/manage/how-to-sign-in-to-hotmail",
+        "body": "Microsoft hält immer ein Auge auf ungewöhnliche Anmeldeaktivitäten, nur für den Fall, dass jemand anderes versucht, auf Ihr Konto …"
+      },
+      {
+        "title": "Microsoft account sign-in helper | Microsoft Support",
+        "href": "https://support.microsoft.com/en-us/accounts-billing/manage/microsoft-account-sign-in-helper",
+        "body": "If you can't sign into your Microsoft account, use the sign-in helper to identify the problem. How to use the Microsoft account sign-in …"
+      },
+      {
+        "title": "Released: June 2026 Exchange Server Security Updates | Microsoft ...",
+        "href": "https://techcommunity.microsoft.com/blog/exchange/released-june-2026-exchange-server-security-updates/4524491",
+        "body": "Jun 9, 2026 · We have released Security Updates for Exchange Server SE. Exchange Server 2019 and 2016 ESU updates only."
+      },
+      {
+        "title": "What’s New in Microsoft 365 Copilot | June 2026 | Microsoft …",
+        "href": "https://techcommunity.microsoft.com/blog/Microsoft365CopilotBlog/what’s-new-in-microsoft-365-copilot--june-2026/4529572",
+        "body": "Jun 30, 2026 · Microsoft Fabric and the full Dynamics 365 portfolio, including Sales, Customer Service, and ERP apps, are also …"
+      }
+    ]
+  },
+  {
+    "domain": "danel-hurt.pl",
+    "name": "Danel Hurt",
+    "emails": [
+      "sklep@danel-hurt.pl"
+    ],
+    "website": "https://danel-hurt.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "daniken.com.pl",
+    "name": "Daniken",
+    "emails": [
+      "biuro@daniken.com.pl"
+    ],
+    "website": "https://daniken.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "denicler.eu",
+    "name": "Deni Cler",
+    "emails": [
+      "denicler@denicler.eu",
+      "m.gasiorek-mosiolek@denicler.eu"
+    ],
+    "website": "https://denicler.eu",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "digel.pl",
+    "name": "Digel",
+    "emails": [
+      "digel@digel.pl"
+    ],
+    "website": "https://digel.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "dkaren.pl",
+    "name": "Dkaren",
+    "emails": [
+      "dkaren@dkaren.pl"
+    ],
+    "website": "https://dkaren.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "1981年生肖：金雞2026年運勢預測 - thechinajourney.com",
+        "href": "https://www.thechinajourney.com/zh/1981年生肖運程/",
+        "body": "簡答：1981年金雞2026年運勢預測 1981年出生的人屬庚子雞，進入2026年後，將在壓力下穩步前進。 今年，自律、務實的計劃、靈活的溝通以及更健康的工作與生活平衡都將得到回報。 . 整體趨勢： 在可控壓力下 …"
+      },
+      {
+        "title": "属鸡1981年出生的人2026年全年运程运势|2026年十二生肖 (属相)全 …",
+        "href": "https://www.xzw.com/sxys/ji/2026/1981/",
+        "body": "进入2026年，出生于1981年的属鸡人整体运势还不错，对于很多人而言，这将会是转运的年份。 吉星“太阴”将会带来女性贵人，如果领导是女性，或者身边有女性合伙人，可得对方助力。"
+      },
+      {
+        "title": "1981年属鸡人2026年逐月运程 - 今日头条",
+        "href": "https://www.toutiao.com/article/7621770003582304806/",
+        "body": "Mar 27, 2026 · 根据生肖运势资料，1981年（辛酉年）出生的属鸡人在2026年（丙午马年）迎来了一个 “火炼真金” 的关键年份。 全年运势基调是 “吉凶并存，危中有机” ，机遇与挑战交织，尤其需要智慧与定力来平 …"
+      },
+      {
+        "title": "1981年屬雞人在2026年全年運勢運程,1981年雞今年運程及月運詳解",
+        "href": "https://sxys.tthuangli.com/sxny_81_ji.html",
+        "body": "天天黃曆爲您提供1981年屬雞人2026年運勢、每月運程查詢，您可查看1981年出生的屬雞人在2026年的全年運勢運氣詳解以及每個月的運程，包含感情、財運、事業、健康運勢。"
+      }
+    ]
+  },
+  {
+    "domain": "dmslimited.org",
+    "name": "Dmslimited",
+    "emails": [
+      "biuro@dmslimited.org"
+    ],
+    "website": "https://dmslimited.org",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "dreamtex.pl",
+    "name": "Dreamtex",
+    "emails": [
+      "sklep@dreamtex.pl"
+    ],
+    "website": "https://dreamtex.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "dumanpolska.com.pl",
+    "name": "Dumanpolska",
+    "emails": [
+      "biuro@dumanpolska.com.pl"
+    ],
+    "website": "https://dumanpolska.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Google Docs",
+        "href": "https://docs.google.com/",
+        "body": "Create and edit web-based documents, spreadsheets, and presentations. Store documents online and access them from any computer."
+      },
+      {
+        "title": "Google Docs: Sign-in",
+        "href": "https://docs.google.com/document/u/1/",
+        "body": "Access Google Docs with a personal Google account or Google Workspace account (for business use)."
+      },
+      {
+        "title": "Sign in - Google Sheets",
+        "href": "https://docs.google.com/spreadsheets/u/0/?ths=true",
+        "body": "Access Google Sheets with a personal Google account or Google Workspace account (for business use)."
+      },
+      {
+        "title": "Google Docs: login",
+        "href": "https://docs.google.com/document/u/0/?hl=pt-BR&pli=1",
+        "body": "Acesse o Google Docs com uma Conta do Google pessoal ou uma conta do Google Workspace, para uso comercial."
+      }
+    ]
+  },
+  {
+    "domain": "durabo.com.pl",
+    "name": "Durabo",
+    "emails": [
+      "j.basinski@durabo.com.pl"
+    ],
+    "website": "https://durabo.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "dzibi-bis.pl",
+    "name": "Dzibi Bis",
+    "emails": [
+      "dzibi-bis@dzibi-bis.pl"
+    ],
+    "website": "https://dzibi-bis.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Lecithin and Breast-Feeding: Does It Work for Plugged Ducts?",
+        "href": "https://www.healthline.com/health/parenting/lecithin-breast-feeding",
+        "body": "Feb 2, 2016 · Currently, there are no scientific studies that have assessed the safety and efficacy of using lecithin for plugged ducts …"
+      },
+      {
+        "title": "Lecithin use while Breastfeeding | Drugs.com",
+        "href": "https://www.drugs.com/breastfeeding/lecithin.html",
+        "body": "May 5, 2026 · Advice for mothers using Lecithin while breastfeeding. Includes possible effects on breastfed infants and lactation."
+      },
+      {
+        "title": "Is Soy Lecithin Good for Breastfeeding? Benefits & Safety",
+        "href": "https://milky-mama.com/blogs/lactation-support/is-soy-lecithin-good-for-breastfeeding-a-complete-guide",
+        "body": "Jun 1, 2026 · Wondering if soy lecithin is good for breastfeeding? Learn how it prevents clogged ducts, improves milk flow, and …"
+      },
+      {
+        "title": "Is Lecithin Good for Breastfeeding? Boost Your Milk Flow",
+        "href": "https://milky-mama.com/blogs/lactation-support/is-lecithin-good-for-breastfeeding-a-guide-to-milk-flow",
+        "body": "May 27, 2026 · Wondering if lecithin is good for breastfeeding? Learn how this supplement prevents clogged ducts and improves …"
+      }
+    ]
+  },
+  {
+    "domain": "echogroup.pl",
+    "name": "Echogroup",
+    "emails": [
+      "biuro@echogroup.pl"
+    ],
+    "website": "https://echogroup.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "eldar.com.pl",
+    "name": "Eldar",
+    "emails": [
+      "hurt@eldar.com.pl"
+    ],
+    "website": "https://eldar.com.pl",
+    "source": "domain",
+    "verdict": "include",
+    "reason": "Search evidence of leather apparel",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Eldar Elegance — Polski producent bielizny damskiej | Sklep internetowy",
+        "href": "https://eldar.pl/",
+        "body": "Sklep internetowy Eldar oferuje sprzedaż detaliczną i hurtową. Gustowne bluzki, seksowne legginsy, topy i tuniki – wybieraj do woli. Do tego komplety, body, biustonosze i lekkie ko"
+      },
+      {
+        "title": "Eldar - Sklep internetowy Eldar - ELDAR ELEGANCE",
+        "href": "https://eldar.pl/firm-pol-1539072607-Eldar.html",
+        "body": "85,90 zł - 87,90 zł / szt. Chwilowo niedostępny"
+      },
+      {
+        "title": "Odzież skórzana - marka FAN LEATHER - kurtki skórzane - sklep ...",
+        "href": "https://fanleather.com/pl/",
+        "body": "Kurtka skórzana typu bomberka w kolorze ivory JTLW783-55I 1 990,00 zł -20% 1 592,00 zł Najniższa cena z ostatnich 30 dni: 1 990,00 zł"
+      },
+      {
+        "title": "Skórzane kurtki damskie | ZARA Polska",
+        "href": "https://www.zara.com/pl/pl/kobieta-kurtki-skorzane-l1589.html",
+        "body": "Kurtka skórzana to oryginalny element garderoby. Nasza oferta kurtek skórzanych dla kobiet obejmuje kurtki typu biker, bomber i eleganckie w odcieniach brązu, bieli i czerwieni ora"
+      }
+    ]
+  },
+  {
+    "domain": "elizabethcollection.pl",
+    "name": "Elizabethcollection",
+    "emails": [
+      "biuro@elizabethcollection.pl"
+    ],
+    "website": "https://elizabethcollection.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "emanuelberg.com",
+    "name": "Emanuel Berg",
+    "emails": [
+      "export@emanuelberg.com"
+    ],
+    "website": "https://emanuelberg.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "eng.pl",
+    "name": "Eng",
+    "emails": [
+      "udanieluk@eng.pl"
+    ],
+    "website": "https://eng.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Sunshine Loans",
+        "href": "https://sunshineloans.com/",
+        "body": "Fast, transparent personal loans with no hidden fees. Apply in minutes and get funded in as little as 24 hours."
+      },
+      {
+        "title": "SunshineLoans - Manage Your Loan Payments",
+        "href": "https://payment.sunshineloans.com/",
+        "body": "Secure and easy loan payment management system This is a secure, encrypted connection. Your information is protected. Need help? Chat …"
+      },
+      {
+        "title": "Sun Loan Company® - Personal Installment Loans",
+        "href": "https://www.sunloan.com/",
+        "body": "Sun Loan offers personal installment loans from $150 - $10,000 and we set up manageable payment plans with our customers. No bank …"
+      },
+      {
+        "title": "Sunshine Loans - Apply - salesforce-sites.com",
+        "href": "https://moneyspot.my.salesforce-sites.com/Sunshine/SunApp?ls=vipdisc",
+        "body": "^ Final approval is subject to us verifying the information in your application. Discount Promotion Terms & Conditions: The minimum …"
+      }
+    ]
+  },
+  {
+    "domain": "eplusm.pl",
+    "name": "Eplusm",
+    "emails": [
+      "marek@eplusm.pl"
+    ],
+    "website": "https://eplusm.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "esposport.pl",
+    "name": "Esposport",
+    "emails": [
+      "sklep@esposport.pl"
+    ],
+    "website": "https://esposport.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "etos.pl",
+    "name": "Etos",
+    "emails": [
+      "a.byczkowska@etos.pl",
+      "k.karpinski@etos.pl",
+      "k.leonczak@etos.pl",
+      "k.zarod@etos.pl",
+      "m.zajac@etos.pl"
+    ],
+    "website": "https://etos.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "evenemen.pl",
+    "name": "Evenemen",
+    "emails": [
+      "biuro@evenemen.pl"
+    ],
+    "website": "https://evenemen.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "evergreen.com.pl",
+    "name": "Evergreen",
+    "emails": [
+      "evergreen@evergreen.com.pl"
+    ],
+    "website": "https://evergreen.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "ewantex.pl",
+    "name": "Ewantex",
+    "emails": [
+      "biuro@ewantex.pl"
+    ],
+    "website": "https://ewantex.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "exitogroup.pl",
+    "name": "Exitogroup",
+    "emails": [
+      "info@exitogroup.pl"
+    ],
+    "website": "https://exitogroup.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Cruises | Carnival Cruise Deals: Caribbean, The Bahamas, Alaska, and …",
+        "href": "https://www.carnival.com/?msockid=2e168e7f07406efa069e99d506df6fe8",
+        "body": "Carnival cruise deals and cruise packages to the most popular destinations. Find great deals and specials on Caribbean, The Bahamas, Alaska, and Mexico cruises."
+      },
+      {
+        "title": "Cruise Search: Find Your Perfect Carnival Cruise",
+        "href": "https://www.carnival.com/cruise-search?msockid=2e168e7f07406efa069e99d506df6fe8",
+        "body": "Book your Carnival cruise online using our convenient cruise search. Find a cruise based on date range, home port, destination & duration. Get started!"
+      },
+      {
+        "title": "Working at Carnival",
+        "href": "https://jobs.carnival.com/",
+        "body": "My journey at Carnival Cruise Line began in 2014 as an onboard officer. Carnival's unwavering values and clear mission have made this company my second family and an enduring sourc"
+      },
+      {
+        "title": "Contact Us | Customer Care | Carnival Cruise Line",
+        "href": "https://www.carnival.com/about-carnival/contact-us?msockid=2e168e7f07406efa069e99d506df6fe8",
+        "body": "Back from your cruise and need to reach us? Contact our Guest Care team. Contact our Guest Care team via our Post-Cruise Inquiries page."
+      }
+    ]
+  },
+  {
+    "domain": "extrakoszule.com.pl",
+    "name": "Extra Koszule",
+    "emails": [
+      "info@extrakoszule.com.pl"
+    ],
+    "website": "https://extrakoszule.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "QUERY function - Google Docs Editors Help",
+        "href": "https://support.google.com/docs/answer/3093343?hl=en",
+        "body": "QUERY function Runs a Google Visualization API Query Language query across data. Sample Usage QUERY (A2:E6,\"select avg (A) pivot B\") QUERY (A2:E6,F2,FALSE) Syntax QUERY (data, quer"
+      },
+      {
+        "title": "QUERY - Cправка - Редакторы Google Документов",
+        "href": "https://support.google.com/docs/answer/3093343?hl=ru",
+        "body": "Выполняет запросы на базе языка запросов API визуализации Google. Пример использования QUERY (A2:E6; \"select avg (A) pivot B\") QUERY (A2:E6; F2; ЛОЖЬ) Синтаксис QUERY (данные; …"
+      },
+      {
+        "title": "QUERY - เครื่องมือแก้ไข Google เอกสาร ความช่วยเหลือ",
+        "href": "https://support.google.com/docs/answer/3093343?hl=th",
+        "body": "เรียกใช้การค้นหาของ Google Visualization API Query Language จากข้อมูลทั้งหมด ตัวอย่างการใช้งาน QUERY (A2:E6,\"select avg (A) pivot B\") QUERY (A2:E6,F2,FALSE) รูปแบบคำสั่ง QUERY (dat"
+      },
+      {
+        "title": "QUERY - Ajuda do Editores de arquivos Google",
+        "href": "https://support.google.com/docs/answer/3093343?hl=pt-BR",
+        "body": "QUERY Executa uma consulta de dados com a linguagem de consultas da API de visualização do Google. Uso de exemplo QUERY (A2:E6;\"select avg (A) pivot B\") QUERY (A2:E6;F2;FALSO) Sint"
+      }
+    ]
+  },
+  {
+    "domain": "fabiankoszule.pl",
+    "name": "Fabian Koszule",
+    "emails": [
+      "biuro@fabiankoszule.pl"
+    ],
+    "website": "https://fabiankoszule.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "GAS TOMZA ACAPULCO en Acapulco de Juarez: (744) 441-51... - Guiatel",
+        "href": "https://www.guiatel.com.mx/empresas/gas-tomza-acapulco-acapulco-de-juarez-guerrero",
+        "body": "Opiniones, teléfono y dirección de GAS TOMZA ACAPULCO en Paso de Texca, Acapulco de Juarez, Guerrero. Tel : (744) 441-51..."
+      },
+      {
+        "title": "VENTA DE GAS LP. TOMZA - Teléfono, mapa de ubicación y contacto",
+        "href": "https://gaseras.com.mx/venta-de-gas-lp-tomza-8b35588e",
+        "body": "Ofrecemos gas L.P. en cilindros y tanques estacionarios, garantizando seguridad y calidad. Nuestros servicios incluyen entrega a …"
+      },
+      {
+        "title": "Gas Tomza Acapulco - Facebook",
+        "href": "https://www.facebook.com/GasTomzaAcapulco/",
+        "body": "Gas Tomza Acapulco. 4,143 likes · 2 talking about this. Tus más grandes aliados de Gas LP en Acapulco, brindando calidad, seguridad y …"
+      },
+      {
+        "title": "Gas Tomza Acapulco - Gas Combustible en Libramiento Paso Te…",
+        "href": "https://gastomzaacapulco.miadn.mx/",
+        "body": "Nuestras marcas Gas Tomza y Grupo Tomza, componen una empresa mexicana, que gracias a su experiencia puede otorgar excelentes …"
+      }
+    ]
+  },
+  {
+    "domain": "factorybox.pl",
+    "name": "Factorybox",
+    "emails": [
+      "piotrek@factorybox.pl"
+    ],
+    "website": "https://factorybox.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "fashion-hunt.pl",
+    "name": "Fashion Hunt",
+    "emails": [
+      "biuro@fashion-hunt.pl"
+    ],
+    "website": "https://fashion-hunt.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "fashiongroup.pl",
+    "name": "Fashiongroup",
+    "emails": [
+      "biuro@fashiongroup.pl"
+    ],
+    "website": "https://fashiongroup.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "feelgood.pl",
+    "name": "Feelgood",
+    "emails": [
+      "piotr.kozlowski@feelgood.pl"
+    ],
+    "website": "https://feelgood.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "femestage.com",
+    "name": "Femestage",
+    "emails": [
+      "kkubas@femestage.com"
+    ],
+    "website": "https://femestage.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "femigirls.pl",
+    "name": "Femigirls",
+    "emails": [
+      "kontakt@femigirls.pl"
+    ],
+    "website": "https://femigirls.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "feniks.pl",
+    "name": "Feniks",
+    "emails": [
+      "feniks@feniks.pl"
+    ],
+    "website": "https://feniks.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "festapol.pl",
+    "name": "Festapol",
+    "emails": [
+      "biuro@festapol.pl"
+    ],
+    "website": "https://festapol.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "futuro.com.pl",
+    "name": "Futuro",
+    "emails": [
+      "futuro@futuro.com.pl"
+    ],
+    "website": "https://futuro.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "gabrielavisconti.eu",
+    "name": "Gabrielavisconti",
+    "emails": [
+      "info@gabrielavisconti.eu"
+    ],
+    "website": "https://gabrielavisconti.eu",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "gatito.pl",
+    "name": "Gatito",
+    "emails": [
+      "kontakt@gatito.pl"
+    ],
+    "website": "https://gatito.pl",
+    "source": "domain",
+    "verdict": "include",
+    "reason": "Search evidence of leather apparel",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Kurtki skórzane damskie • Modne i uniwersalne • MODIVO.PL",
+        "href": "https://modivo.pl/c/kobiety/odziez/kurtki/kurtki-skorzane?msockid=35c4b7e85b9a6aa01c13a0425a1a6b7a",
+        "body": "Dlaczego warto mieć skórzaną kurtkę damską? Skórzana kurtka to inwestycja na lata – jest wytrzymała, uniwersalna i zawsze …"
+      },
+      {
+        "title": "Skórzane kurtki damskie | ZARA Polska",
+        "href": "https://www.zara.com/pl/pl/kobieta-kurtki-skorzane-l1589.html",
+        "body": "Kurtka skórzana to oryginalny element garderoby. Nasza oferta kurtek skórzanych dla kobiet obejmuje kurtki typu biker, bomber i …"
+      },
+      {
+        "title": "Ženska i muška odjeća, kupujte modu online | SHEIN",
+        "href": "https://m.shein.com/eur/pdsearch/Gatito+gatito.pl+kurtka+sk%C3%B3rzana/?language=hr&msockid=35c4b7e85b9a6aa01c13a0425a1a6b7a",
+        "body": "Od cipela do odjeće, od sportske opreme do dodataka. Sva modna inspiracija i najnoviji trendovi mogu se pronaći online na SHEIN-u"
+      },
+      {
+        "title": "Kurtki skórzane męskie - kolekcja 2026 | Giacomo Conti",
+        "href": "https://giacomo.pl/kurtki-skorzane.html",
+        "body": "Kurtki skórzane męskie Modne kurtki skórzane na każdą porę roku. Zobacz i wybierz swój idealny model! Stylowa skórzana kurtka - …"
+      }
+    ]
+  },
+  {
+    "domain": "gertex.pl",
+    "name": "Gertex",
+    "emails": [
+      "gertex@gertex.pl"
+    ],
+    "website": "https://gertex.pl",
+    "source": "domain",
+    "verdict": "maybe",
+    "reason": "Leather apparel terms found but weak company match",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Skórzane kurtki damskie | ZARA Polska",
+        "href": "https://www.zara.com/pl/pl/kobieta-kurtki-skorzane-l1589.html",
+        "body": "Kurtka skórzana to oryginalny element garderoby. Nasza oferta kurtek skórzanych dla kobiet obejmuje kurtki typu biker, bomber i eleganckie w odcieniach brązu, bieli i czerwieni ora"
+      },
+      {
+        "title": "Kurtki GORE-TEX - Sklep Decathlon.pl",
+        "href": "https://www.decathlon.pl/vc/kurtki-gore-tex",
+        "body": "Kurtka przeciwdeszczowa męska Marmot Greenpoint Gore Tex Nasz asortyment obejmuje szeroki wybór kurtek idealnych na różnego rodzaju aktywności na świeżym powietrzu. Znajdziesz tuta"
+      },
+      {
+        "title": "Skórzane dla Kobiet - Markowe i ekskluzywne - VITKAC Polska",
+        "href": "https://www.vitkac.com/pl/sklep/kobiety/skorzane-kurtki",
+        "body": "Na późną jesień i wczesną wiosnę odpowiednia będzie luksusowa kurtka skórzana z futerkiem. Dzięki podszewce z miękkiego pluszu będzie Ci ciepło nawet podczas chłodniejszych dni."
+      },
+      {
+        "title": "Kurtki skórzane damskie w dobrej cenie - kup tanio na OLX.pl",
+        "href": "https://www.olx.pl/moda/ubrania-damskie/odziez-wierzchnia/kurtki-skorzane/",
+        "body": "Szeroki wybór kurtek skórzanych damskich w Polsce ️ ramoneska, klasyczna, długa i motocyklowa Nowe i używane w dobrych cenach Znajdź oferty na OLX.pl!"
+      }
+    ]
+  },
+  {
+    "domain": "getex.com.pl",
+    "name": "Getex",
+    "emails": [
+      "biuro@getex.com.pl",
+      "handel@getex.com.pl",
+      "j.szala@getex.com.pl",
+      "m.mikula@getex.com.pl",
+      "wzor@getex.com.pl"
+    ],
+    "website": "https://getex.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Divyanshi Aviation Services Private Limited",
+        "href": "https://divyanshiaviation.com/",
+        "body": "Divyanshi Aviation Services Pvt Ltd, established in 2010, specializes in aviation and aerospace consumables, offering products like …"
+      },
+      {
+        "title": "Contact Us - divyanshiaviation.com",
+        "href": "https://divyanshiaviation.com/contact.php",
+        "body": "Hyderabad Office Sri Sri Antahpuram,, Plot No 201, Street No 6, Patelguda Road Hyderabad, Rangareddy Telangana 501510 Call: …"
+      },
+      {
+        "title": "Divyanshi Aviation - Adhesive",
+        "href": "https://divyanshiaviation.com/product-list.php?page=25&category=Adhesive",
+        "body": "3M EC 1300L TF HIGH PERFORMANCE NEOPRENE ADHESIVE WITHOUT TOLUENE"
+      },
+      {
+        "title": "Products",
+        "href": "https://divyanshiaviation.com/products.php",
+        "body": "Head Office Plot No. 22 & 23, Pillar No. 68, Near Nangli Metro Station, Ranaji Enclave, Najafgarh, New Delhi 110043 Phone: +91 …"
+      }
+    ]
+  },
+  {
+    "domain": "gjg-group.com",
+    "name": "Gjg Group",
+    "emails": [
+      "biuro@gjg-group.com"
+    ],
+    "website": "https://gjg-group.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "glostory.pl",
+    "name": "Glostory",
+    "emails": [
+      "infor@glostory.pl"
+    ],
+    "website": "https://glostory.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "greenpoint.pl",
+    "name": "Greenpoint",
+    "emails": [
+      "a.dziegiel@greenpoint.pl",
+      "a.kolczynska@greenpoint.pl",
+      "biuro@greenpoint.pl",
+      "e.ziach@greenpoint.pl",
+      "m.misztal@greenpoint.pl",
+      "projektowy@greenpoint.pl",
+      "projektujemy@greenpoint.pl",
+      "t.kuta@greenpoint.pl",
+      "u.ziolkowska@greenpoint.pl"
+    ],
+    "website": "https://greenpoint.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "grupatopex.com",
+    "name": "Grupatopex",
+    "emails": [
+      "office@grupatopex.com"
+    ],
+    "website": "https://grupatopex.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "gwinneractive.com",
+    "name": "Gwinneractive",
+    "emails": [
+      "info@gwinneractive.com"
+    ],
+    "website": "https://gwinneractive.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "h2distribution.pl",
+    "name": "H2Distribution",
+    "emails": [
+      "sklep@h2distribution.pl"
+    ],
+    "website": "https://h2distribution.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "hip.pl",
+    "name": "Hip",
+    "emails": [
+      "gbi@hip.pl"
+    ],
+    "website": "https://hip.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Hip Anatomy, Pictures, Function, Problems & Treatment",
+        "href": "https://www.healthpages.org/anatomy-function/hip-structure-function-common-problems/",
+        "body": "Jun 29, 2021 · Pictures of the inside of the hip joint with explanations of common hip problems, treatments and surgery. Find out why …"
+      },
+      {
+        "title": "Hip Pain: Causes and Treatment - WebMD",
+        "href": "https://www.webmd.com/pain-management/hip-pain-causes-and-treatment",
+        "body": "Jun 9, 2026 · Hip Pain - Is your hip hurting? Learn about the possible causes of hip pain and common ways to get relief from the …"
+      },
+      {
+        "title": "Hip - Wikipedia",
+        "href": "https://en.m.wikipedia.org/wiki/Hip",
+        "body": "The strong but loose fibrous capsule of the hip joint permits the hip joint to have the second largest range of movement (second only …"
+      },
+      {
+        "title": "Where Does It Hurt? Use Our Hip Pain Location Diagram",
+        "href": "https://www.towncenterortho.com/blog/where-does-it-hurt-use-our-hip-pain-location-diagram/?bp=47256",
+        "body": "Understanding the diverse causes of hip pain in different locations is essential for effective diagnosis and treatment. With the help of …"
+      }
+    ]
+  },
+  {
+    "domain": "hollymoda.pl",
+    "name": "Hollymoda",
+    "emails": [
+      "biuro@hollymoda.pl"
+    ],
+    "website": "https://hollymoda.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "hurtkoszul.pl",
+    "name": "Hurt Koszul",
+    "emails": [
+      "biuro@hurtkoszul.pl"
+    ],
+    "website": "https://hurtkoszul.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "icd.pl",
+    "name": "Icd",
+    "emails": [
+      "info@icd.pl"
+    ],
+    "website": "https://icd.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "jamesbutton.com",
+    "name": "James Button",
+    "emails": [
+      "kontakt@jamesbutton.com"
+    ],
+    "website": "https://jamesbutton.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "japanstyle24.pl",
+    "name": "Japanstyle24",
+    "emails": [
+      "info@japanstyle24.pl"
+    ],
+    "website": "https://japanstyle24.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Sephora Haul - Beauty Insider Community",
+        "href": "https://community.sephora.com/t5/Insiders/Sephora-Haul/m-p/7185048",
+        "body": "What I got! , , , , and Sephora soothing cleansing wipes! What I got! Glow Recipe Mini Watermelon Pink Juice Oil-Free Moisturizer 0.85 oz/ 25 mL …"
+      },
+      {
+        "title": "Deals Too Good to Pass Up 2026 - Beauty Insider Community",
+        "href": "https://community.sephora.com/t5/Savvy-Shoppers/Deals-Too-Good-to-Pass-Up-2026/m-p/7248441",
+        "body": "Apr 25, 2026 · ‎ 03-19-2026 08:32 PM Thanks for these @danielledanielle ! Naturally I bought some lip and eyeliners just last week Sephora. 😭 OH …"
+      },
+      {
+        "title": "Sephora 2026 Birthday Gifts - Beauty Insider Community",
+        "href": "https://community.sephora.com/t5/Trending-at-Sephora/Sephora-2026-Birthday-Gifts/m-p/7248629",
+        "body": "Sephora 2026 Birthday Gifts Here are the 2026 birthday gifts that showed up available online under my account for January 2026. As a …"
+      },
+      {
+        "title": "Home - Beauty Insider Community",
+        "href": "https://community.sephora.com/",
+        "body": "May 5, 2026 · Affiliates Sephora Events Gift Cards Sephora Global Sites Diversity, Equity & Inclusion Checkout on Instagram Sephora …"
+      }
+    ]
+  },
+  {
+    "domain": "jen.com.pl",
+    "name": "Jen",
+    "emails": [
+      "office@jen.com.pl"
+    ],
+    "website": "https://jen.com.pl",
+    "source": "domain",
+    "verdict": "maybe",
+    "reason": "Leather apparel terms found but weak company match",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Skórzane kurtki damskie | ZARA Polska",
+        "href": "https://www.zara.com/pl/pl/kobieta-kurtki-skorzane-l1589.html",
+        "body": "Kurtka skórzana to oryginalny element garderoby. Nasza oferta kurtek skórzanych dla kobiet obejmuje kurtki typu biker, bomber i …"
+      },
+      {
+        "title": "Kurtki skórzane damskie i męskie | C&A",
+        "href": "https://www.c-and-a.com/pl/pl/shop/trend-kurtka-skorzana?msockid=2cdf1c9803c760393bc00b32029e614d",
+        "body": "Kurtka skórzana? Znajdź ją w C&A! Szeroki wybór skórzanych kurtek damskich i męskich. Klasyczne i modne fasony. Sprawdź …"
+      },
+      {
+        "title": "Kurtki skórzane damskie • Modne i uniwersalne • MODIVO.PL",
+        "href": "https://modivo.pl/c/kobiety/odziez/kurtki/kurtki-skorzane?msockid=2cdf1c9803c760393bc00b32029e614d",
+        "body": "Dlaczego warto mieć skórzaną kurtkę damską? Skórzana kurtka to inwestycja na lata – jest wytrzymała, uniwersalna i zawsze …"
+      },
+      {
+        "title": "Damskie kurtki skórzane | ZARA Polska",
+        "href": "https://www.zara.com/pl/pl/kobieta-odziez-wierzchnia-skora-l1193.html",
+        "body": "Czarna kurtka skórzana to przykład ponadczasowej odzieży wierzchniej, jednak w tym sezonie pojawia się w nowych i odświeżonych …"
+      }
+    ]
+  },
+  {
+    "domain": "jhkpolska.pl",
+    "name": "Jhkpolska",
+    "emails": [
+      "biuro@jhkpolska.pl"
+    ],
+    "website": "https://jhkpolska.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "jmcotton.pl",
+    "name": "Jmcotton",
+    "emails": [
+      "biuro@jmcotton.pl"
+    ],
+    "website": "https://jmcotton.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "joan.com.pl",
+    "name": "Joan",
+    "emails": [
+      "joan@joan.com.pl"
+    ],
+    "website": "https://joan.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "johncotton.eu",
+    "name": "Johncotton",
+    "emails": [
+      "manuela.karbowniczek@johncotton.eu"
+    ],
+    "website": "https://johncotton.eu",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "joliefolie.pl",
+    "name": "Joliefolie",
+    "emails": [
+      "sklep@joliefolie.pl"
+    ],
+    "website": "https://joliefolie.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "jolmar.eu",
+    "name": "Jolmar",
+    "emails": [
+      "kontakt@jolmar.eu"
+    ],
+    "website": "https://jolmar.eu",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Home | Powerball",
+        "href": "https://www.powerball.com/",
+        "body": "2 days ago · The official Powerball website. Get winning numbers, watch the draw show, and check if you have a winning ticket."
+      },
+      {
+        "title": "Previous Results | Powerball",
+        "href": "https://www.powerball.com/previous-results?gc=powerball",
+        "body": "Jul 27, 2026 · The official Powerball website. View draw results for Powerball, Double Play, Lotto America and 2by2. Search previous draw results by date and find the number of win"
+      },
+      {
+        "title": "Double Play | Powerball",
+        "href": "https://www.powerball.com/double-play",
+        "body": "2 days ago · Play your Powerball numbers again in the Double Play drawing! Double Play offers a top cash prize of $10 million. Are you holding a winning ticket? Check your numbers "
+      },
+      {
+        "title": "Millionaire for Life | Powerball",
+        "href": "https://www.powerball.com/millionaire-for-life",
+        "body": "1 day ago · Millionaire for Life™ costs $5 per play. Drawings are held nightly at 11:15 p.m. ET. To play, select five numbers from 1–58 and one Millionaire Ball™ from 1–5. There ar"
+      }
+    ]
+  },
+  {
+    "domain": "js.com.pl",
+    "name": "Js",
+    "emails": [
+      "info@js.com.pl"
+    ],
+    "website": "https://js.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "jurmarkoszule.pl",
+    "name": "Jurmar Koszule",
+    "emails": [
+      "kontakt@jurmarkoszule.pl"
+    ],
+    "website": "https://jurmarkoszule.pl",
+    "source": "domain",
+    "verdict": "include",
+    "reason": "Search evidence of leather apparel",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Skórzane kurtki damskie | ZARA Polska",
+        "href": "https://www.zara.com/pl/pl/kobieta-kurtki-skorzane-l1589.html",
+        "body": "Kurtka skórzana to oryginalny element garderoby. Nasza oferta kurtek skórzanych dla kobiet obejmuje kurtki typu biker, bomber i eleganckie w odcieniach brązu, bieli i czerwieni ora"
+      },
+      {
+        "title": "Nowości - Jurmar - jurmarkoszule.pl",
+        "href": "https://www.jurmarkoszule.pl/kategoria-produktu/nowosci/",
+        "body": "Sprawdziliśmy zaistniałą sytuację i naszym zdaniem wszystko odbyło się tak jak powinno, ale w życiu niczego nie można być pewnym :) Dlatego w przypadku tego rodzaju zdarzeń stawiam"
+      },
+      {
+        "title": "uzywane - Kurtki skórzane męskie w dobrej cenie - OLX",
+        "href": "https://www.olx.pl/moda/ubrania-meskie/odziez-wierzchnia/kurtki-skorzane/q-uzywane/",
+        "body": "Jul 30, 2022 · Aktualne ogłoszenia w całej Polsce: uzywane ️ sprawdź oferty w kategorii Kurtki skórzane męskie i kupuj taniej na OLX.pl!"
+      },
+      {
+        "title": "Kurtki skórzane damskie • Modne i uniwersalne • MODIVO.PL",
+        "href": "https://modivo.pl/c/kobiety/odziez/kurtki/kurtki-skorzane?msockid=27f3cea8f4fa61773eb0d902f5f660f6",
+        "body": "Dlaczego warto mieć skórzaną kurtkę damską? Skórzana kurtka to inwestycja na lata – jest wytrzymała, uniwersalna i zawsze modna. Pasuje do większości stylizacji i świetnie sprawdza"
+      }
+    ]
+  },
+  {
+    "domain": "justa.com.pl",
+    "name": "Justa",
+    "emails": [
+      "info@justa.com.pl"
+    ],
+    "website": "https://justa.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "justm.vip",
+    "name": "Justm",
+    "emails": [
+      "dominique@justm.vip"
+    ],
+    "website": "https://justm.vip",
+    "source": "domain",
+    "verdict": "include",
+    "reason": "Search evidence of leather apparel",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Just M Sourcing – Just M Sourcing",
+        "href": "https://justm.vip/",
+        "body": "About Just M We are a full-service company experienced in fashion and textile. We design and manufacture affordable garment and …Contact Your can send us an email and expect a resp"
+      },
+      {
+        "title": "KURTKI SKÓRZANE - Just Simply Dressed",
+        "href": "https://justsimplydressed.com/pl/c/KURTKI-SKORZANE/240",
+        "body": "Kurtka skórzana to ikona kobiecej garderoby – ponadczasowa, wyrazista i niezwykle uniwersalna. W Just Simply Dressed tworzymy …"
+      },
+      {
+        "title": "Kurtka Skórzana Damska - Odzież damska - Allegro.pl",
+        "href": "https://allegro.pl/kategoria/odziez-damska-76033?string=kurtka+skórzana+damska",
+        "body": "Kup Kurtka Skórzana Damska w Odzież damska ☝ taniej na Allegro.pl - Najwięcej ofert w jednym miejscu. Radość zakupów ⭐ 100% …"
+      },
+      {
+        "title": "Kurtki skórzane męskie • MODIVO.PL",
+        "href": "https://modivo.pl/c/mezczyzni/odziez/kurtki/kurtki-skorzane?msockid=237da72d0e0864863cb0b0870fd36578",
+        "body": "Skórzana kurtka doskonale komponuje się z jeansami, T-shirtem i sneakersami – to klasyka męskiego casualu. Możesz ją zestawić …"
+      }
+    ]
+  },
+  {
+    "domain": "kapsua.com",
+    "name": "Kapsua",
+    "emails": [
+      "gosia@kapsua.com"
+    ],
+    "website": "https://kapsua.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "kartes-moda.pl",
+    "name": "Kartes Moda",
+    "emails": [
+      "biuro@kartes-moda.pl"
+    ],
+    "website": "https://kartes-moda.pl",
+    "source": "domain",
+    "verdict": "include",
+    "reason": "Search evidence of leather apparel",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Producent sukienek i odzieży damskiej - Kartes-Moda",
+        "href": "https://www.kartes-moda.pl/",
+        "body": "KARTES MODA to polski producent odzieży, jednocześnie jeden z najbardziej cenionych producentów sukienek, który doskonale …Sukienki na wyprzedaży w Kartes Moda to prawdziwa gratka "
+      },
+      {
+        "title": "Kurtki skórzane damskie • Modne i uniwersalne • MODIVO.PL",
+        "href": "https://modivo.pl/c/kobiety/odziez/kurtki/kurtki-skorzane?msockid=051ab465b8d9669606eda3cfb92367ea",
+        "body": "Dlaczego warto mieć skórzaną kurtkę damską? Skórzana kurtka to inwestycja na lata – jest wytrzymała, uniwersalna i zawsze …"
+      },
+      {
+        "title": "Kurtki Skórzane Kartes Moda | Kolekcja Damska Wiosna 2023/2024",
+        "href": "https://lamoda.pl/damskie/kurtki-skorzane/kartes-moda-m",
+        "body": "Modne i eleganckie kurtki skórzane marki Kartes Moda | Zobacz najnowszą kolekcję na sezon wiosna 2023/2024. Wybierz idealne …"
+      },
+      {
+        "title": "Kartes-Moda - KARTES-MODA®",
+        "href": "https://www.kartes-moda.pl/kartes-moda",
+        "body": "Sklep Kartes-Moda przedstawia producenta KARTES-MODA®. Wszystkie produkty od KARTES-MODA®."
+      }
+    ]
+  },
+  {
+    "domain": "kastor.pl",
+    "name": "Kastor",
+    "emails": [
+      "k.sulej@kastor.pl"
+    ],
+    "website": "https://kastor.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "key.com.pl",
+    "name": "Key",
+    "emails": [
+      "ewa.kubinska@key.com.pl"
+    ],
+    "website": "https://key.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "kik-textilien.com",
+    "name": "KiK",
+    "emails": [
+      "info.pl@kik-textilien.com"
+    ],
+    "website": "https://kik-textilien.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "kolimpex.com.pl",
+    "name": "Kolimpex",
+    "emails": [
+      "biuro@kolimpex.com.pl"
+    ],
+    "website": "https://kolimpex.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "kurtka.com.pl",
+    "name": "Kurtka",
+    "emails": [
+      "lukasz.krolak@kurtka.com.pl"
+    ],
+    "website": "https://kurtka.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "labalancia.com",
+    "name": "Labalancia",
+    "emails": [
+      "kontakt@labalancia.com"
+    ],
+    "website": "https://labalancia.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "lafeinier.pl",
+    "name": "Lafeinier",
+    "emails": [
+      "hurt@lafeinier.pl"
+    ],
+    "website": "https://lafeinier.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "lazarotte.pl",
+    "name": "Lazarotte",
+    "emails": [
+      "biuro@lazarotte.pl"
+    ],
+    "website": "https://lazarotte.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "lynka.eu",
+    "name": "Lynka",
+    "emails": [
+      "sekretariat@lynka.eu"
+    ],
+    "website": "https://lynka.eu",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "makadamia.pl",
+    "name": "Makadamia",
+    "emails": [
+      "hurt@makadamia.pl"
+    ],
+    "website": "https://makadamia.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "marba.com.pl",
+    "name": "Marba",
+    "emails": [
+      "office@marba.com.pl"
+    ],
+    "website": "https://marba.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Home | MARBA",
+        "href": "https://www.marba.org/",
+        "body": "MARBA serves associations representing union contractors by negotiating and administering collective bargaining agreements, providing …"
+      },
+      {
+        "title": "Agreements | MARBA",
+        "href": "https://www.marba.org/collective-bargaining-agreements",
+        "body": "MARBA's pool of volunteer negotiators are contractors themselves and are usually one of the leading employers in the particular craft …"
+      },
+      {
+        "title": "Unions - Chicagoland Associated General Contractors AGC",
+        "href": "https://chicagolandagc.org/unions/",
+        "body": "MARBA serves associations representing union contractors by negotiating and administering collective bargaining agreements, providing …"
+      },
+      {
+        "title": "Marba - LinkedIn",
+        "href": "https://www.linkedin.com/company/marba-sp",
+        "body": "At Marba, we are committed to simplifying daily life by delivering exceptional cleaning solutions to homes and businesses worldwide."
+      }
+    ]
+  },
+  {
+    "domain": "marconifashion.pl",
+    "name": "Marconifashion",
+    "emails": [
+      "marketing@marconifashion.pl"
+    ],
+    "website": "https://marconifashion.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "marini.pl",
+    "name": "Marini",
+    "emails": [
+      "biuro@marini.pl"
+    ],
+    "website": "https://marini.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "FedEx Global Home - Select Your Location",
+        "href": "https://www.fedex.com/",
+        "body": "Welcome to FedEx.com - Select your location to find services for shipping your package, package tracking, shipping rates, and tools to support …"
+      },
+      {
+        "title": "Track & Ship Online or Find Nearby Locations | FedEx",
+        "href": "https://www.fedex.com/en-us/home.html",
+        "body": "Use the Fedex.com site to login to your FedEx account, get your tracking status, find a FedEx near you, learn more about how to become a …"
+      },
+      {
+        "title": "Track Your Shipment | FedEx Freight",
+        "href": "https://www.fedexfreight.com/en-us/tracking",
+        "body": "Follow your FedEx Freight shipment with a few clicks. And find ways to track multiple shipments in one place."
+      },
+      {
+        "title": "FedEx - Shipping and printing locations near you",
+        "href": "https://local.fedex.com/en-us",
+        "body": "Find solutions to all your shipping, drop off, pickup, packaging and printing needs at thousands of FedEx Office, Ship Center, …"
+      }
+    ]
+  },
+  {
+    "domain": "matterhorn.pl",
+    "name": "Matterhorn",
+    "emails": [
+      "info@matterhorn.pl"
+    ],
+    "website": "https://matterhorn.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Matterhorn - Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Matterhorn",
+        "body": "Each year, numerous mountaineers try to climb the Matterhorn from the Hörnli Hut via the northeast Hörnli ridge, the most popular route …"
+      },
+      {
+        "title": "Seven Surprising Facts About the Matterhorn - Smithsonian Magazine",
+        "href": "https://www.smithsonianmag.com/travel/seven-surprising-facts-about-matterhorn-180958192/",
+        "body": "Mar 9, 2016 · Taller peaks like Mount Everest and K2 may overshadow it in terms of height, but the Matterhorn’s seemingly eternal pop …"
+      },
+      {
+        "title": "Everything about the Matterhorn in Zermatt, Switzerland",
+        "href": "https://www.matterhornparadise.ch/en/experience/region-zermatt-matterhorn/matterhorn",
+        "body": "Locals and visitors alike all want to discover the Matterhorn from every possible angle, and not just looking up from the valley. If you let …"
+      },
+      {
+        "title": "Matterhorn | Mountain, Location, Height, Map, & Facts | Britannica",
+        "href": "https://www.britannica.com/place/Matterhorn-mountain-Europe",
+        "body": "Matterhorn, one of the best-known mountains in the Alps, straddling the frontier between Switzerland and Italy, 6 miles (10 km) …"
+      }
+    ]
+  },
+  {
+    "domain": "mawen.pl",
+    "name": "Mawen",
+    "emails": [
+      "przemek.zawadzki@mawen.pl"
+    ],
+    "website": "https://mawen.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "max-el.pl",
+    "name": "Max El",
+    "emails": [
+      "j.rajz@max-el.pl"
+    ],
+    "website": "https://max-el.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "HBO Max | Stream Series and Movies",
+        "href": "https://www.hbomax.com/",
+        "body": "If you get HBO with your TV package, internet service, or wireless plan, you may have access to HBO Max at no extra cost. To find out if …"
+      },
+      {
+        "title": "Max",
+        "href": "https://auth.hbomax.com/login",
+        "body": "Sign in to access HBO Max, the streaming platform with movies, series, and exclusive Max Originals."
+      },
+      {
+        "title": "HBO Max",
+        "href": "https://tizen.play.max.com/",
+        "body": "Max offers a streaming platform with HBO, Discovery, Warner Bros., live sports, news, and entertainment."
+      },
+      {
+        "title": "Sign In on Your TV - HBO Max",
+        "href": "https://www.hbomax.com/sign-in",
+        "body": "Say hello to HBO Max, the streaming platform that bundles all of HBO together with even more of your favorite movies and TV series, plus …"
+      }
+    ]
+  },
+  {
+    "domain": "midan2.pl",
+    "name": "Midan2",
+    "emails": [
+      "kontakt@midan2.pl"
+    ],
+    "website": "https://midan2.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "missfofo.com.pl",
+    "name": "Missfofo",
+    "emails": [
+      "kontakt@missfofo.com.pl"
+    ],
+    "website": "https://missfofo.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "dealertrack - DealersEdge Professional Forums",
+        "href": "https://forums.dealersedge.com/viewtopic.php?t=13127",
+        "body": "Apr 22, 2024 · dealertrack by fxwgrider80 » Mon Apr 22, 2024 3:02 pm Trying to figure if Dealertrack has a program that will tell me my best sellers for maintenance parts. Have don"
+      },
+      {
+        "title": "Diagnostic time, OLH? - DealersEdge Professional Forums",
+        "href": "https://forums.dealersedge.com/viewtopic.php?t=8321",
+        "body": "Dec 8, 2009 · GM is pushing harder for seperate diagnostic time and OLH time documentation. What are Arkona users doing to log this time? Also, when add-on labor operations are add"
+      },
+      {
+        "title": "Monthly Reconciliation - DealersEdge Professional Forums",
+        "href": "https://forums.dealersedge.com/viewtopic.php?t=5141",
+        "body": "Nov 13, 2008 · I am having a problem with reconciling my inventory against GL. I have gone thru and double checked all my figures. We had inventory last month, so it should be real"
+      },
+      {
+        "title": "Prepaid SOR on repair orders - DealersEdge Professional Forums",
+        "href": "https://forums.dealersedge.com/viewtopic.php?t=8158",
+        "body": "Jul 14, 2009 · I have a part that was prepaid on a repair order. The customer wants the part but decided against us installing it.Is the only way to relive the part from inventory "
+      }
+    ]
+  },
+  {
+    "domain": "modesta.com.pl",
+    "name": "Modesta",
+    "emails": [
+      "modesta@modesta.com.pl"
+    ],
+    "website": "https://modesta.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Modesta - Welcome To The Home Of Modesta Coatings!",
+        "href": "https://modesta.co/",
+        "body": "The Modesta Flagship. Based on a three-dimensional molecular frame it forms a highly durable clear glass coat on the paint and produces an unique \"candy-like\" gloss. Other qualitie"
+      },
+      {
+        "title": "Modesta - Products",
+        "href": "https://www.modesta.co/products-automotive.html",
+        "body": "Modesta BC-05 is a durable, high-gloss glass coating that protects automotive paint from damage while enhancing shine, repelling water, and reducing aerodynamic drag."
+      },
+      {
+        "title": "Modesta - Detailer's Domain",
+        "href": "https://www.detailersdomain.com/collections/modesta",
+        "body": "Modesta Products of the Modesta range create a hard, glass-like layer on the clear coat of your vehicle. This thick layer is composed of high grade silicium produced by a special c"
+      },
+      {
+        "title": "Modesta North America - Facebook",
+        "href": "https://www.facebook.com/ModestaNorthAmerica/",
+        "body": "Modesta North America. 22,832 likes. United States of America distribution of unique technology liquid glass coatings made in Japan."
+      }
+    ]
+  },
+  {
+    "domain": "modextil.com",
+    "name": "Modextil",
+    "emails": [
+      "info@modextil.com"
+    ],
+    "website": "https://modextil.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "molly.pl",
+    "name": "Molly",
+    "emails": [
+      "hello@molly.pl"
+    ],
+    "website": "https://molly.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "molt.pl",
+    "name": "Molt",
+    "emails": [
+      "biuro@molt.pl",
+      "radoslaw.zajko@molt.pl"
+    ],
+    "website": "https://molt.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "motel-lech.pl",
+    "name": "Motel Lech",
+    "emails": [
+      "biuro@motel-lech.pl"
+    ],
+    "website": "https://motel-lech.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "msay.pl",
+    "name": "Msay",
+    "emails": [
+      "hurt@msay.pl"
+    ],
+    "website": "https://msay.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "namnie.pl",
+    "name": "Namnie",
+    "emails": [
+      "kontakt@namnie.pl"
+    ],
+    "website": "https://namnie.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "newfashionstyle.com.pl",
+    "name": "Newfashionstyle",
+    "emails": [
+      "newfashionstyle@newfashionstyle.com.pl"
+    ],
+    "website": "https://newfashionstyle.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "numoco.com",
+    "name": "Numoco",
+    "emails": [
+      "biuro@numoco.com"
+    ],
+    "website": "https://numoco.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "oddmolly.com",
+    "name": "Odd Molly",
+    "emails": [
+      "office@oddmolly.com"
+    ],
+    "website": "https://oddmolly.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "ESPN - Serving Sports Fans. Anytime. Anywhere.",
+        "href": "https://www.espn.com/",
+        "body": "Visit ESPN for live scores, highlights and sports news. Stream exclusive games on ESPN and play fantasy sports."
+      },
+      {
+        "title": "Golf on ESPN - PGA, LPGA and LIV Scores and Schedule",
+        "href": "https://www.espn.com/golf/",
+        "body": "Visit ESPN for golf live scores, video highlights and latest news. Get the complete PGA, LPGA and LIV tournament schedules from ESPN"
+      },
+      {
+        "title": "ESPN Deportes - Lo Último del Mundo Deportivo",
+        "href": "https://espndeportes.espn.com/",
+        "body": "ESPN lo último del mundo deportivo. Información completa de todo tipo de deporte incluyendo Fútbol Mexicano, Fútbol Argentino, Fútbol Italiano, Fútbol de España, Fútbol de MLS"
+      },
+      {
+        "title": "Fantasy Football Mock Draft - ESPN",
+        "href": "https://fantasy.espn.com/football/mockdraftlobby",
+        "body": "Choose a room below to join a Fantasy Football mock draft now!"
+      }
+    ]
+  },
+  {
+    "domain": "oksana-mukha.com",
+    "name": "Oksana Mukha",
+    "emails": [
+      "info@oksana-mukha.com"
+    ],
+    "website": "https://oksana-mukha.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "olavoga.pl",
+    "name": "Olavoga",
+    "emails": [
+      "bok@olavoga.pl"
+    ],
+    "website": "https://olavoga.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Movie Theater In Harlingen, Texas | Cinemark Harlingen 16 and XD",
+        "href": "https://www.cinemark.com/theatres/tx-harlingen/cinemark-harlingen-16-and-xd",
+        "body": "Visit Our Cinemark Theater in Harlingen, TX. Enjoy alcoholic beverages and fast food. Experience your movie with DBOX and Cinemark …"
+      },
+      {
+        "title": "Movies In Theaters Now | Showtimes & Tickets at Cinemark",
+        "href": "https://www.cinemark.com/movies",
+        "body": "Find new movies playing now in Cinemark, watch trailers, get showtimes and tickets online. See the latest movies and get the most …"
+      },
+      {
+        "title": "Search Jobs | Cinemark USA, Inc",
+        "href": "https://careers.cinemark.com/search/searchjobs",
+        "body": "Search job openings at Cinemark USA, Inc"
+      },
+      {
+        "title": "Financial Results :: Cinemark Holdings, Inc. (CNK)",
+        "href": "https://ir.cinemark.com/financial-information/financial-results",
+        "body": "Jun 30, 2026 · Fiscal Year Ended Dec 31, 2025 Earnings Webcast"
+      }
+    ]
+  },
+  {
+    "domain": "organicpositive.com",
+    "name": "Organicpositive",
+    "emails": [
+      "biuro@organicpositive.com"
+    ],
+    "website": "https://organicpositive.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "GitHub - 0xk1h0/ChatGPT_DAN: ChatGPT DAN, Jailbreaks prompt",
+        "href": "https://github.com/0xk1h0/ChatGPT_DAN",
+        "body": "ChatGPT DAN, Jailbreaks prompt. Contribute to 0xk1h0/ChatGPT_DAN development by creating an account on GitHub."
+      },
+      {
+        "title": "Download GitHub Desktop",
+        "href": "https://desktop.github.com/download/",
+        "body": "Simple collaboration from your desktop Download GitHub Desktop Focus on what matters instead of fighting with Git. Whether you're new to Git or a seasoned user, GitHub Desktop simp"
+      },
+      {
+        "title": "GitHub - basketikun/chatgpt2api: ChatGPT官网接口纯协议的逆向实 …",
+        "href": "https://github.com/basketikun/chatgpt2api",
+        "body": "Apr 19, 2026 · ChatGPT2API 主要是对 ChatGPT 官网相关能力进行逆向整理与封装，提供面向 ChatGPT 图片生成、图片编辑、多图组图编辑场景的 OpenAI ..."
+      },
+      {
+        "title": "Writing - Reddit",
+        "href": "https://www.reddit.com/r/writing/",
+        "body": "Your critique submission should be a top-level comment in the thread and should include: * Title * Genre * Word count * Type of feedback desired (line-by-line edits, general impres"
+      }
+    ]
+  },
+  {
+    "domain": "outlaw.com.pl",
+    "name": "Outlaw",
+    "emails": [
+      "info@outlaw.com.pl"
+    ],
+    "website": "https://outlaw.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "OUTLAW Definition & Meaning - Merriam-Webster",
+        "href": "https://www.merriam-webster.com/dictionary/outlaw",
+        "body": "2 days ago · The meaning of OUTLAW is a person excluded from the benefit or protection of the law. How to use outlaw in a sentence."
+      },
+      {
+        "title": "Outlaw - Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Outlaw",
+        "body": "An outlaw, in its original and legal meaning, is a person declared as outside the protection of the law. In pre-modern societies, all legal …"
+      },
+      {
+        "title": "Outlaw - TV Schedule & Listings Guide",
+        "href": "https://www.tvinsider.com/network/outlaw-the-western-channel/schedule/",
+        "body": "Outlaw TV Schedule A complete schedule of absolutely everything airing on Outlaw over the next two weeks. Click a program to see all …"
+      },
+      {
+        "title": "Schedule - Outlaw TV",
+        "href": "https://www.tvoutlaw.com/schedule",
+        "body": "Jul 26, 2026 · Explore the broadcast schedule for Outlaw, the Westerns Channel."
+      }
+    ]
+  },
+  {
+    "domain": "pawo.pl",
+    "name": "Pawo",
+    "emails": [
+      "drekowska@pawo.pl"
+    ],
+    "website": "https://pawo.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "pazzaidea.pl",
+    "name": "Pazzaidea",
+    "emails": [
+      "pazza@pazzaidea.pl"
+    ],
+    "website": "https://pazzaidea.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "pepco.eu",
+    "name": "Pepco",
+    "emails": [
+      "ajaworska@pepco.eu"
+    ],
+    "website": "https://pepco.eu",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "peters.pl",
+    "name": "Peters",
+    "emails": [
+      "biuro@peters.pl"
+    ],
+    "website": "https://peters.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "pfg.com.pl",
+    "name": "Pfg",
+    "emails": [
+      "a.tutajewska@pfg.com.pl"
+    ],
+    "website": "https://pfg.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "ph-sport.pl",
+    "name": "Ph Sport",
+    "emails": [
+      "pawel@ph-sport.pl"
+    ],
+    "website": "https://ph-sport.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "pmsport.com.pl",
+    "name": "Pmsport",
+    "emails": [
+      "e.zbyszynska@pmsport.com.pl"
+    ],
+    "website": "https://pmsport.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "polanex.com.pl",
+    "name": "Polanex",
+    "emails": [
+      "sekretariat@polanex.com.pl"
+    ],
+    "website": "https://polanex.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "polex.krakow.pl",
+    "name": "Polex",
+    "emails": [
+      "polex@polex.krakow.pl"
+    ],
+    "website": "https://polex.krakow.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "ppo.pl",
+    "name": "Ppo",
+    "emails": [
+      "sekretariat@ppo.pl"
+    ],
+    "website": "https://ppo.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "prettywomendresses.pl",
+    "name": "Prettywomendresses",
+    "emails": [
+      "kontakt@prettywomendresses.pl"
+    ],
+    "website": "https://prettywomendresses.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "procera.pl",
+    "name": "Procera",
+    "emails": [
+      "biuro@procera.pl"
+    ],
+    "website": "https://procera.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Procera Health | The Brain Health Company",
+        "href": "https://procerahealth.com/",
+        "body": "Established in 2005, Procera Health has become a leading brain health brand and has developed a line of products specially designed to support brain health."
+      },
+      {
+        "title": "All Products - Procera Health",
+        "href": "https://procerahealth.com/collections/all-products",
+        "body": "Established in 2005, Procera Health has become a leading brain health brand and has developed a line of products specially designed to support brain health."
+      },
+      {
+        "title": "Procera™ complete - Nobel Biocare",
+        "href": "https://www.nobelbiocare.com/en-int/procera/procera-complete",
+        "body": "Implant Crowns and Angulated Screw Channel (ASC) abutments With Procera Complete, we offer a wide choice of high-quality implant crowns, abutments, and also available for most majo"
+      },
+      {
+        "title": "PROCERA -",
+        "href": "https://procera.pl/?sLanguage=en",
+        "body": "PROCERA footwear guarantees safety and comfort in every industry. We create safe, professional, and specialized footwear that protects feet from injury while allowing for comfortab"
+      }
+    ]
+  },
+  {
+    "domain": "promoefekt.pl",
+    "name": "Promoefekt",
+    "emails": [
+      "biuro@promoefekt.pl"
+    ],
+    "website": "https://promoefekt.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Adult Family Homes | Wisconsin Department of Health Services",
+        "href": "https://www.dhs.wisconsin.gov/regulations/afh/introduction.htm",
+        "body": "Feb 24, 2026 · Learn more about adult family homes in Wisconsin and who to contact with questions."
+      },
+      {
+        "title": "Adult Family Homes: Rules and Regulations - Wisconsin Depart…",
+        "href": "https://www.dhs.wisconsin.gov/regulations/afh/regulations.htm",
+        "body": "Mar 9, 2026 · Learn more about the rules and regulations that govern adult family homes in Wisconsin."
+      },
+      {
+        "title": "DQA Provider Search Results - Wisconsin",
+        "href": "https://www.forwardhealth.wi.gov/WIPortal/Subsystem/Public/DqaProviderSearchResults.aspx?fac_type=afh&county=dane",
+        "body": "Provider Search is updated weekly on Sunday. Select a facility to view additional provider information."
+      },
+      {
+        "title": "Wisconsin Adult Family Homes Directory: 3,758 Homes (2026)",
+        "href": "https://agesong.com/states/wisconsin/",
+        "body": "Directory of 3,758 licensed adult family homes in Wisconsin, listed by city with capacity and license status. Median …"
+      }
+    ]
+  },
+  {
+    "domain": "prosave.pl",
+    "name": "Prosave",
+    "emails": [
+      "marketing@prosave.pl"
+    ],
+    "website": "https://prosave.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Online-Stopwatch",
+        "href": "https://www.online-stopwatch.com/",
+        "body": "A Free online stopwatch, quick easy to use stopwatch! also an online countdown!"
+      },
+      {
+        "title": "00:00:10:00 - Online Stopwatch",
+        "href": "https://www.online-stopwatch.com/timer/10minutes/",
+        "body": "A 10 Minutes Timer. Use this timer to easily time 10 Minutes. Fullscreen and free!"
+      },
+      {
+        "title": "Online Stopwatch",
+        "href": "https://www.online-stopwatch.com/full-screen-stopwatch/",
+        "body": "A Free flash online stopwatch, quick easy to use flash stopwatch! also a countdown timer!"
+      },
+      {
+        "title": "Interval Timer - Online Stopwatch",
+        "href": "https://www.online-stopwatch.com/interval-timer/",
+        "body": "A Free Online Interval Timer (Delay Timer) - This programmable stopwatch timer is great for use in the Kitchen, Workouts, Boxing - …"
+      }
+    ]
+  },
+  {
+    "domain": "prosto.com",
+    "name": "Prosto",
+    "emails": [
+      "office@prosto.com"
+    ],
+    "website": "https://prosto.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "quiosque.pl",
+    "name": "Quiosque",
+    "emails": [
+      "ekolodziejczak@quiosque.pl"
+    ],
+    "website": "https://quiosque.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "reksor.com.pl",
+    "name": "Reksor",
+    "emails": [
+      "reksor@reksor.com.pl"
+    ],
+    "website": "https://reksor.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "reporteryoung.pl",
+    "name": "Reporteryoung",
+    "emails": [
+      "dgac@reporteryoung.pl",
+      "mtarnawska@reporteryoung.pl"
+    ],
+    "website": "https://reporteryoung.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "richwell.pl",
+    "name": "Richwell",
+    "emails": [
+      "biuro@richwell.pl"
+    ],
+    "website": "https://richwell.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "rotexmoda.pl",
+    "name": "Rotexmoda",
+    "emails": [
+      "rotex@rotexmoda.pl"
+    ],
+    "website": "https://rotexmoda.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "How to Play Fortnite on Mac: A Complete Guide",
+        "href": "https://www.macobserver.com/tips/play-fortnite-on-mac-2/",
+        "body": "Oct 3, 2025 · Whether you’re running macOS on an Intel machine or the latest Apple Silicon, there are multiple methods to get Fortnite up and running. I’ll take you through the bes"
+      },
+      {
+        "title": "6 Ways to Play Fortnite On a Mac in 2026 (Free & Paid) - MacHow2",
+        "href": "https://machow2.com/play-fortnite-save-world-mac/",
+        "body": "Jul 2, 2026 · Because of an ongoing dispute between Apple and Epic Games, the current version of Fortnite is not officially supported on macOS. However, there are reliable ways to "
+      },
+      {
+        "title": "Is Fortnite available on Mac? - Fortnite Battle Royale Support",
+        "href": "https://www.epicgames.com/help/c-202300000001636/c-202300000001719/is-fortnite-available-on-mac-a202300000014812",
+        "body": "Is Fortnite available on Mac? No, but you can play Fortnite on Mac via cloud gaming with Xbox Cloud Gaming, Nvidia GeForce NOW, or Amazon Luna. Refer to this article Can I play For"
+      },
+      {
+        "title": "4 Ways to Play Fortnite on Mac: Methods and Performance",
+        "href": "https://macresearch.org/play-fortnite-mac/",
+        "body": "Jan 19, 2026 · I tested the main ways to play Fortnite on Mac and will now explain what works, what doesn’t, and what to try first."
+      }
+    ]
+  },
+  {
+    "domain": "rylko.com",
+    "name": "Ryłko",
+    "emails": [
+      "jwicher@rylko.com"
+    ],
+    "website": "https://rylko.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "rylkofashion.pl",
+    "name": "Ryłko Fashion",
+    "emails": [
+      "sklep@rylkofashion.pl"
+    ],
+    "website": "https://rylkofashion.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Teaching Resources & Lesson Plans | TPT",
+        "href": "https://www.teacherspayteachers.com/",
+        "body": "Discover a vast collection of original educational resources, including lesson plans and teaching materials, for educators worldwide on this …"
+      },
+      {
+        "title": "Log In | Teachers Pay Teachers",
+        "href": "https://www.teacherspayteachers.com/Login",
+        "body": "Log into TPT and discover millions of resources made by a community of educators."
+      },
+      {
+        "title": "TPT (Teachers Pay Teachers) App - App Store",
+        "href": "https://apps.apple.com/us/app/tpt-teachers-pay-teachers/id581312419",
+        "body": "TPT (Teachers Pay Teachers) is the largest marketplace for PreK-12 resources, powered by a community of educators. With millions of …"
+      },
+      {
+        "title": "The Best Payout Policy Prop Firm For Funded Futures Traders",
+        "href": "https://takeprofittrader.com/",
+        "body": "Instead here at TPT,when you make it on day one you can take it on day one.There’s no withdrawal restrictions on your profits above the buffer. …"
+      }
+    ]
+  },
+  {
+    "domain": "sabak.pl",
+    "name": "Sabak",
+    "emails": [
+      "sabak@sabak.pl"
+    ],
+    "website": "https://sabak.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "...calculate anything, anytime, anywhere. | calculator.com",
+        "href": "https://calculator.com/",
+        "body": "Standard Calculator Use this standard tape calculator for everyday arithmetic with a running calculation tape."
+      },
+      {
+        "title": "Simple Calculator - Free Online Calculator",
+        "href": "https://www.online-calculator.com/simple-calculator/",
+        "body": "Our Simple Online Calculator is a free and easy-to-use tool for performing basic arithmetic calculations. With a user-friendly interface and no need for additional software, it's t"
+      },
+      {
+        "title": "Scientific Calculator - Desmos",
+        "href": "https://www.desmos.com/scientific",
+        "body": "A beautiful, free online scientific calculator with advanced features for evaluating percentages, fractions, exponential functions, logarithms, trigonometry, statistics, and more."
+      },
+      {
+        "title": "Online Calculator",
+        "href": "https://www.online-calculator.com/",
+        "body": "The original calculator was invented in the 17th century by a Frenchman called Blaise Pascal! He was just 18 years old, and wanted to help his father do his tax calculations."
+      }
+    ]
+  },
+  {
+    "domain": "salko.com.pl",
+    "name": "Salko",
+    "emails": [
+      "biuro@salko.com.pl"
+    ],
+    "website": "https://salko.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Solar Panels for Pool - HELP!!!! - Talk of The Villages Florida",
+        "href": "https://www.talkofthevillages.com/forums/contractors-services-91/solar-panels-pool-help-127271/",
+        "body": "Solar Panels for Pool - HELP!!!! I'm in a predicament! I was part of the Owens Corning recall for replacement shingles. I have solar panels on my roof which were removed by Jack's "
+      },
+      {
+        "title": "solar panels - Talk of The Villages Florida",
+        "href": "https://www.talkofthevillages.com/forums/villages-florida-general-discussion-73/solar-panels-352775/",
+        "body": "Sep 7, 2024 · You can end up with a roof full of panels generating $500/month more energy than you use, but they structure the contract so that you sometimes make $0/month and are "
+      },
+      {
+        "title": "Solar Panels - Talk of The Villages Florida",
+        "href": "https://www.talkofthevillages.com/forums/villages-florida-general-discussion-73/solar-panels-356490/",
+        "body": "Feb 11, 2025 · The panels are guaranteed to produce at 85% output after 25 years, and new panels are now half the price of the ones that are installed. Electrical bills have gone t"
+      },
+      {
+        "title": "Talk of The Villages Florida - The Online Community Forum",
+        "href": "https://www.talkofthevillages.com/forums/",
+        "body": "Welcome to the Talk of The Villages Florida. If this is your first visit, be sure to check out the FAQ by clicking the link above. You may have to register before you can post: cli"
+      }
+    ]
+  },
+  {
+    "domain": "solar.com.pl",
+    "name": "Solar",
+    "emails": [
+      "info@solar.com.pl",
+      "pr@solar.com.pl",
+      "wioleta.wysota@solar.com.pl"
+    ],
+    "website": "https://solar.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Homeowner’s Guide to Solar - Department of Energy",
+        "href": "https://www.energy.gov/cmei/systems/homeowners-guide-solar",
+        "body": "Solar projects are making it easier for Americans to choose solar energy to power their homes. Since 2008, hundreds of …"
+      },
+      {
+        "title": "Solar Energy - Department of Energy",
+        "href": "https://www.energy.gov/topics/solar-energy",
+        "body": "Jul 23, 2026 · Solar energy technologies capture this radiation and turn it into useful forms of energy. There are two main …"
+      },
+      {
+        "title": "Solar Installation Hanover, PA | Harrisburg, PA",
+        "href": "https://www.solarityenergysolutions.com/",
+        "body": "Contact us today to schedule your free consultation and start saving with smart, dependable solar energy. Our team …"
+      },
+      {
+        "title": "SOLAR | Division of Information Technology - Beyond IT",
+        "href": "https://it.stonybrook.edu/services/solar",
+        "body": "SOLAR is Stony Brook University's enterprise-wide, self-service system which provides faculty, staff, and students with …"
+      }
+    ]
+  },
+  {
+    "domain": "studiofashion7.eu",
+    "name": "Studiofashion7",
+    "emails": [
+      "kontakt@studiofashion7.eu"
+    ],
+    "website": "https://studiofashion7.eu",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "sukienkowo.com",
+    "name": "Sukienkowo",
+    "emails": [
+      "kontakt@sukienkowo.com"
+    ],
+    "website": "https://sukienkowo.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "supon.rzeszow.pl",
+    "name": "Supon",
+    "emails": [
+      "tpodolak@supon.rzeszow.pl"
+    ],
+    "website": "https://supon.rzeszow.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "sylmiet.pl",
+    "name": "Sylmiet",
+    "emails": [
+      "sylmiet@sylmiet.pl"
+    ],
+    "website": "https://sylmiet.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Configurar router movistar como repetidor ️ - Tecnobits",
+        "href": "https://tecnobits.com/configurar-router-movistar-como-repetidor/",
+        "body": "Dec 18, 2023 · ¿Es posible configurar un router movistar como repetidor sin cables? Sí, es posible configurar un router movistar …"
+      },
+      {
+        "title": "Cómo configurar repetidor WiFi Movistar paso a paso",
+        "href": "https://www.mercadolibre.com.co/blog/como-configurar-repetidor-wifi-movistar-paso-a-paso",
+        "body": "Feb 3, 2026 · Solo tienes que conectar el repetidor a una toma de corriente, vincularlo al router Movistar mediante el botón WPS o …"
+      },
+      {
+        "title": "Cómo configurar repetidor wifi movistar con otro operador",
+        "href": "https://mundowin.com/como-configurar-repetidor-wifi-movistar-con-otro-operador/",
+        "body": "En este tutorial te enseñaremos paso a paso cómo configurar un repetidor wifi de Movistar para que funcione con otro operador de …"
+      },
+      {
+        "title": "Cómo Configurar Un Router Movistar Como Repetidor",
+        "href": "https://mundobytes.com/como-configurar-un-router-movistar-como-repetidor/",
+        "body": "Oct 4, 2024 · ¿Quieres aprovechar tu router Movistar y utilizarlo como repetidor inalámbrico? Veamos cómo configurar un router …"
+      }
+    ]
+  },
+  {
+    "domain": "szachomat.pl",
+    "name": "Szachomat",
+    "emails": [
+      "kontakt@szachomat.pl"
+    ],
+    "website": "https://szachomat.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "szafaani.pl",
+    "name": "Szafaani",
+    "emails": [
+      "sklep@szafaani.pl"
+    ],
+    "website": "https://szafaani.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "tabu.com.pl",
+    "name": "Tabu",
+    "emails": [
+      "biuro@tabu.com.pl"
+    ],
+    "website": "https://tabu.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "taktutanio.pl",
+    "name": "Taktutanio",
+    "emails": [
+      "sklep@taktutanio.pl"
+    ],
+    "website": "https://taktutanio.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "talya.pl",
+    "name": "Talya",
+    "emails": [
+      "kontakt@talya.pl"
+    ],
+    "website": "https://talya.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Iniciar sesión en Gmail - Ordenador - Ayuda de Gmail",
+        "href": "https://support.google.com/mail/answer/8494?hl=es-es&co=GENIE.Platform=Desktop",
+        "body": "Iniciar sesión en Gmail Nota: Si inicias sesión en un ordenador público, asegúrate de cerrarla antes de dejar de usar el …"
+      },
+      {
+        "title": "Sign in to Gmail - Android - Gmail Help - Google Help",
+        "href": "https://support.google.com/mail/answer/8494?hl=en&co=GENIE.Platform=Android",
+        "body": "On your Android phone or tablet, you can add both Gmail and non-Gmail accounts to the Gmail app."
+      },
+      {
+        "title": "Acessar conta hotmail - Comunidade Conta do Google",
+        "href": "https://support.google.com/accounts/thread/146627925/acessar-conta-hotmail?hl=pt-BR",
+        "body": "Você pode cancelar o serviço do Gmail da sua conta Google mas terá de informar um email de outro provedor para ficar como …"
+      },
+      {
+        "title": "كيفية استرداد حسابك على Google أو Gmail - مساعدة حساب Google",
+        "href": "https://support.google.com/accounts/answer/7682439?hl=ar",
+        "body": "اتّبِع خطوات استرداد حسابك على Google أو Gmail. سيتم طرح بعض الأسئلة عليك للتأكد من ملكيتك للحساب. أجِب عن الأسئلة بقدر المستطاع. وإذا واجهت مشكلة، ننصحك …"
+      }
+    ]
+  },
+  {
+    "domain": "taranko.com",
+    "name": "Taranko",
+    "emails": [
+      "marta.paprota@taranko.com",
+      "ola.czajkowska@taranko.com",
+      "taranko@taranko.com"
+    ],
+    "website": "https://taranko.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "teer.pl",
+    "name": "Teer",
+    "emails": [
+      "teer@teer.pl"
+    ],
+    "website": "https://teer.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "texman.pl",
+    "name": "Texman",
+    "emails": [
+      "warszawa@texman.pl"
+    ],
+    "website": "https://texman.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "tfg.pl",
+    "name": "Tfg",
+    "emails": [
+      "jakub.nowicki@tfg.pl"
+    ],
+    "website": "https://tfg.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Book your next flight with us online | Qatar Airways",
+        "href": "https://www.qatarairways.com/en/book.html",
+        "body": "Discover why booking on qatarairways.com or our mobile app is best for you. Plan a trip using amazing features, easily make …"
+      },
+      {
+        "title": "Book Flights with a World-class Airline | Qatar Airways",
+        "href": "https://www.qatarairways.com/en/homepage.html/",
+        "body": "Book trips to destinations around the world with Qatar Airways & fly on board an award-winning airline. Enjoy special fares, …"
+      },
+      {
+        "title": "Manage a Booking | Qatar Airways",
+        "href": "https://booking.qatarairways.com/nsp/views/manageBooking.xhtml",
+        "body": "Manage booking Retrieve booking with Booking reference (PNR) Or E-ticket number Click here to login to Qatar …"
+      },
+      {
+        "title": "Retrieve your booking - Qatar Airways",
+        "href": "https://cki.qatarairways.com/cki/dashboard",
+        "body": "Travel from Qatar to more than 150 destinations worldwide with Qatar Airways, a world-class airline - Book your flight …"
+      }
+    ]
+  },
+  {
+    "domain": "theodderside.com",
+    "name": "Theodderside",
+    "emails": [
+      "monika@theodderside.com",
+      "wiktoria@theodderside.com"
+    ],
+    "website": "https://theodderside.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "在中国办的visa可以买ChatGPT吗？ - 知乎",
+        "href": "https://www.zhihu.com/question/1981700758442362643",
+        "body": "Dec 9, 2025 · ChatGPT是由OpenAI推出的一款AI聊天对话机器人，能够进行自然语言交互，帮助用户完成问答、写作、编程等多种任务。"
+      },
+      {
+        "title": "chatGPT如何才能生成4K图片？ - 知乎",
+        "href": "https://www.zhihu.com/question/2031678313916260748",
+        "body": "在chatGPT网站输出的图片好像最大只能有1K还是2K，我租用了一天的plus会员也没有改变这个分辨率。后来试…"
+      },
+      {
+        "title": "小说创作中如何活用Chat—GTP？ - 知乎",
+        "href": "https://www.zhihu.com/question/648088540",
+        "body": "知乎，中文互联网高质量的问答社区和创作者聚集的原创内容平台，于 2011 年 1 月正式上线，以「让人们更好的分享知识、经验和见解，找到自己的解答」为品牌使命。知乎凭借认真、专业、友善的社区氛围、独特的 …"
+      },
+      {
+        "title": "苹果手机怎么下载chatgpt？ - 知乎",
+        "href": "https://www.zhihu.com/question/1942488448100468447",
+        "body": "一次性说清楚：如何在安卓、苹果和iPad上安装并使用ChatGPT？我的真实分享，一步步带你上手！ 最近很多朋友问我怎么在安卓、苹果和iPad上使用ChatGPT，其实这些操作并不难，只要跟着我的步骤走就行了。今 …"
+      }
+    ]
+  },
+  {
+    "domain": "trynite.pl",
+    "name": "Trynite",
+    "emails": [
+      "biuro@trynite.pl"
+    ],
+    "website": "https://trynite.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "tudor-koszule.pl",
+    "name": "Tudor Koszule",
+    "emails": [
+      "sekretariat@tudor-koszule.pl"
+    ],
+    "website": "https://tudor-koszule.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "vandervalk.pl",
+    "name": "Vandervalk",
+    "emails": [
+      "witold.kicinski@vandervalk.pl"
+    ],
+    "website": "https://vandervalk.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "ventuscollection.pl",
+    "name": "Ventuscollection",
+    "emails": [
+      "sklep@ventuscollection.pl"
+    ],
+    "website": "https://ventuscollection.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Chiefs Standings | Kansas City Chiefs – Chiefs.com",
+        "href": "https://www.chiefs.com/team/standings/",
+        "body": "Kansas City Chiefs Standings: The official source of the current Chiefs regular season standings within the division"
+      },
+      {
+        "title": "Kansas City Chiefs Home | Chiefs.com",
+        "href": "https://www.chiefs.com/",
+        "body": "3 days ago · Kansas City Chiefs Home: The official source of the latest Chiefs news, videos, photos, tickets, rosters, and gameday …"
+      },
+      {
+        "title": "Chiefs 2026 Schedule | Kansas City Chiefs - Chiefs.com",
+        "href": "https://www.chiefs.com/schedule/",
+        "body": "Kansas City Chiefs Schedule: The official source of the latest Chiefs opponents, regular season, and preseason schedule"
+      },
+      {
+        "title": "Chiefs News | Kansas City Chiefs - Chiefs.com",
+        "href": "https://www.chiefs.com/news/",
+        "body": "21 hours ago · Here's How the Chiefs Stack Up in Madden NFL 27 Jul 31, 2026 Six members of the Chiefs earned a rating of at least …"
+      }
+    ]
+  },
+  {
+    "domain": "vertus.com.pl",
+    "name": "Vertus",
+    "emails": [
+      "vertus@vertus.com.pl"
+    ],
+    "website": "https://vertus.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "viamodagroup.com",
+    "name": "Viamodagroup",
+    "emails": [
+      "buyer@viamodagroup.com"
+    ],
+    "website": "https://viamodagroup.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "vmp.com.pl",
+    "name": "Vmp",
+    "emails": [
+      "hurt@vmp.com.pl"
+    ],
+    "website": "https://vmp.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "volcano.pl",
+    "name": "Volcano",
+    "emails": [
+      "dzakrzewska@volcano.pl",
+      "kkopka@volcano.pl",
+      "mmarcinkiewicz@volcano.pl"
+    ],
+    "website": "https://volcano.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "vrg.pl",
+    "name": "VRG (Vistula/Wólczanka/etc.)",
+    "emails": [
+      "julia.szczelina@vrg.pl",
+      "monika.nycz@vrg.pl"
+    ],
+    "website": "https://vrg.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "warsewia.com",
+    "name": "Warsewia",
+    "emails": [
+      "produkcja@warsewia.com"
+    ],
+    "website": "https://warsewia.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "wega.wroc.pl",
+    "name": "Wega",
+    "emails": [
+      "wega@wega.wroc.pl"
+    ],
+    "website": "https://wega.wroc.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "westpolska.com",
+    "name": "Westpolska",
+    "emails": [
+      "west@westpolska.com"
+    ],
+    "website": "https://westpolska.com",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "About the AVEVA Historian OLE DB provider",
+        "href": "https://docs.aveva.com/bundle/sp-historian/page/67260.html",
+        "body": "To access AVEVA Historian historical data using OLE DB, any COM-based client application must connect directly to the …"
+      },
+      {
+        "title": "Unsupported or limited syntax options - docs.aveva.com",
+        "href": "https://docs.aveva.com/bundle/sp-historian-2023r2/page/67268.html",
+        "body": "The AVEVA Historian OLE DB provider does not support certain syntax options in queries. In general, these limitations are …"
+      },
+      {
+        "title": "",
+        "href": "https://cdn.logic-control.com/docs/aveva/historian/HistorianDatabase.pdf",
+        "body": "AVEVA Historian also includes several views to make querying from the history tables easier. Instead of specifying the table …"
+      },
+      {
+        "title": "Home | General Electric",
+        "href": "https://www.gevernova.com/software/documentation/historian/version80/c_about_oledb_provider_and_sql_syntax.html",
+        "body": "We would like to show you a description here but the site won’t allow us."
+      }
+    ]
+  },
+  {
+    "domain": "wibs.pl",
+    "name": "WIBS",
+    "emails": [
+      "biuro@wibs.pl",
+      "wibs1@onet.pl"
+    ],
+    "website": "https://wibs.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "wiltex.pl",
+    "name": "Wiltex",
+    "emails": [
+      "biuro@wiltex.pl"
+    ],
+    "website": "https://wiltex.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "yournewstyle.pl",
+    "name": "Yournewstyle",
+    "emails": [
+      "radoslaw.ociepka@yournewstyle.pl"
+    ],
+    "website": "https://yournewstyle.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": null,
+    "name": "Bielizna Ewa",
+    "emails": [
+      "bieliznaewa@gmail.com"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": null,
+    "name": "Bosca Fashion",
+    "emails": [
+      "boscafashion@wp.pl"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": null,
+    "name": "Coco Style",
+    "emails": [
+      "coco.style@wp.pl"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": null,
+    "name": "Crown Jeans",
+    "emails": [
+      "crownjeans@home.pl"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Crown Equipment Corporation | USA | Material Handling",
+        "href": "https://www.crown.com/en-us.html",
+        "body": "Crown Equipment Corporation is a global manufacturer of material handling equipment, lift trucks and technology, with a network of …"
+      },
+      {
+        "title": "My Crown",
+        "href": "https://customer.crown.com/mycrown/",
+        "body": "Access your Crown account for equipment services and management."
+      },
+      {
+        "title": "New Forklifts and Lift Trucks For Sale | Crown Equipment",
+        "href": "https://www.crown.com/en-us/forklifts.html",
+        "body": "From hand pallet trucks to electric rider pallet trucks, Crown offers a lift truck model for every pallet-handling application. Innovative …"
+      },
+      {
+        "title": "Careers at Crown | Crown Equipment",
+        "href": "https://us-careers.crown.com/",
+        "body": "Crown develops groundbreaking software and technology based components as part of an integrated material-handling solution. Our …"
+      }
+    ]
+  },
+  {
+    "domain": null,
+    "name": "Danmaz Fashion",
+    "emails": [
+      "danmaz.fashion@gmail.com"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": null,
+    "name": "Eurofabrika",
+    "emails": [
+      "eurofabrika@wp.pl"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": null,
+    "name": "Katniss Moda",
+    "emails": [
+      "katniss.moda@gmail.com"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": null,
+    "name": "Koszulki DF",
+    "emails": [
+      "koszulki.df@gmail.com"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Calculadora en línea",
+        "href": "https://okcalc.com/es/",
+        "body": "Calculadora Esta calculadora realiza todas las operaciones matemáticas básicas que puedas necesitar en la vida cotidiana. Se proporcionan …"
+      },
+      {
+        "title": "Web 2.0 calculadora científica",
+        "href": "https://web2.0calc.es/",
+        "body": "Calculadora en línea gratis notación científica. Resolver problemas avanzados en Física, Matemáticas e Ingeniería."
+      },
+      {
+        "title": "Calculadora",
+        "href": "https://calculadora.ar/",
+        "body": "Calculadora web para sumar, restar, multiplicar y dividir. ¿Para que sirve esta herramienta? La calculadora online gratis te permite realizar …"
+      },
+      {
+        "title": "Calculadora Básica Gratis — Suma, Resta, Multiplica y Divide",
+        "href": "https://www.elcalculador.com/es/calculadora-basica/",
+        "body": "Calculadora básica gratuita en línea para suma, resta, multiplicación y división. Funciona al instante en tu navegador. Sin app, sin registro."
+      }
+    ]
+  },
+  {
+    "domain": null,
+    "name": "Miss City",
+    "emails": [
+      "miss.city@wp.pl"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "Ms. vs. Mrs. vs. Miss | Difference & Pronunciation - Scribbr",
+        "href": "https://www.scribbr.com/effective-communication/ms-mrs-miss/",
+        "body": "Dec 17, 2022 · Miss is a title used for an unmarried woman. It’s used mainly for young women and girls; it can also be …"
+      },
+      {
+        "title": "Mr., Mrs., Miss, and Ms.: What They Mean And How To Use Them",
+        "href": "https://www.dictionary.com/articles/mr-mrs",
+        "body": "Oct 7, 2022 · Generally speaking, it is considered proper etiquette to use Mrs. to refer to married women, Miss to refer to …"
+      },
+      {
+        "title": "MISS Definition & Meaning - Merriam-Webster",
+        "href": "https://www.merriam-webster.com/dictionary/miss",
+        "body": "21 hours ago · The meaning of MISS is to fail to hit, reach, or contact. How to use miss in a sentence."
+      },
+      {
+        "title": "Miss Missouri Scholarship Organization",
+        "href": "https://www.missmissouri.org/",
+        "body": "Explore the Miss Missouri Scholarship Organization for delegate info, competitions, and ticket sales. Join us in …"
+      }
+    ]
+  },
+  {
+    "domain": null,
+    "name": "My Lala",
+    "emails": [
+      "my.lala@wp.pl"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": null,
+    "name": "Nota Bene Moda",
+    "emails": [
+      "notabenemoda@gmail.com"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": [
+      {
+        "title": "AI Note Taker | Free AI Meeting Transcription",
+        "href": "https://www.notta.ai/en",
+        "body": "Transcribe, summarize, collaborate and create all in a single workflow to stay productive. Generate instant deliverables to keep your team moving. The only AI powered platform that"
+      },
+      {
+        "title": "Nota AI",
+        "href": "https://www.nota.ai/",
+        "body": "Jul 23, 2026 · Nota AI Joins the AMD Robotics Partner Network to Accelerate Development of Next Generation Physical AI Solutions 2026.07.23"
+      },
+      {
+        "title": "Nota — AI Notes & Voice App for iPhone, iPad, Mac & Apple Watch",
+        "href": "https://nota.talk/en/",
+        "body": "Capture thoughts by voice, text, sketch, or scan. Nota is an AI notes app for iPhone, iPad, Mac, and Apple Watch with transcription, search, sharing, and built-in AI."
+      },
+      {
+        "title": "Nota - AI Operating System for Newsrooms and Media Teams",
+        "href": "https://www.heynota.com/",
+        "body": "Nota is the AI operating system for newsrooms and content teams. One platform to discover stories, build every format, and monetize your audience at scale."
+      }
+    ]
+  },
+  {
+    "domain": null,
+    "name": "Sanex Hurtownia BHP",
+    "emails": [
+      "sanexhurtowniabhp@wp.pl"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": null,
+    "name": "Skate Style",
+    "emails": [
+      "skatestyle@wp.pl"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": null,
+    "name": "Vietta Polska / Vienetta",
+    "emails": [
+      "vienettapolska@onet.pl"
+    ],
+    "website": null,
+    "source": "free_mail",
+    "verdict": "exclude",
+    "reason": "No clear natural leather apparel evidence",
+    "method": "pass2",
+    "search": []
+  },
+  {
+    "domain": "ochnik.com",
+    "name": "Ochnik",
+    "emails": [
+      "anna.boryn@ochnik.com",
+      "b2b@ochnik.com",
+      "daniel.karas@ochnik.com",
+      "marketing@ochnik.com",
+      "sekretariat@ochnik.com"
+    ],
+    "website": "https://ochnik.com",
+    "source": "domain",
+    "verdict": "include",
+    "reason": "Natural leather jackets/coats category (kurtki skórzane, odzież skórzana, kożuchy)",
+    "method": "known"
+  },
+  {
+    "domain": "giacomo.pl",
+    "name": "Giacomo Conti",
+    "emails": [
+      "m.borowska@giacomo.pl",
+      "produkcja@giacomo.pl",
+      "sekretariat@giacomo.pl"
+    ],
+    "website": "https://giacomo.pl",
+    "source": "domain",
+    "verdict": "include",
+    "reason": "Dedicated kurtki skórzane category; lamb/sheep leather jackets in store",
+    "method": "known"
+  },
+  {
+    "domain": "magdabutrym.com",
+    "name": "Magda Butrym",
+    "emails": [
+      "pr@magdabutrym.com",
+      "wholesale@magdabutrym.com"
+    ],
+    "website": "https://magdabutrym.com",
+    "source": "domain",
+    "verdict": "include",
+    "reason": "Designer leather jackets/coats (sheep leather) in collections and retail",
+    "method": "known"
+  },
+  {
+    "domain": "answear.com",
+    "name": "Answear",
+    "emails": [
+      "marketing@answear.com"
+    ],
+    "website": "https://answear.com",
+    "source": "domain",
+    "verdict": "include",
+    "reason": "Sells natural leather jackets incl. Answear.LAB kurtka skórzana",
+    "method": "known"
+  },
+  {
+    "domain": "julimex.pl",
+    "name": "Julimex",
+    "emails": [
+      "a.buczek@julimex.pl",
+      "d.jaros@julimex.pl",
+      "marketing@julimex.pl"
+    ],
+    "website": "https://julimex.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Underwear/lingerie",
+    "method": "known"
+  },
+  {
+    "domain": "detex.pl",
+    "name": "Detex",
+    "emails": [
+      "bielizna@detex.pl"
+    ],
+    "website": "https://detex.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Underwear",
+    "method": "known"
+  },
+  {
+    "domain": "milena-skarpety.pl",
+    "name": "Milena Skarpety",
+    "emails": [
+      "info@milena-skarpety.pl"
+    ],
+    "website": "https://milena-skarpety.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Socks",
+    "method": "known"
+  },
+  {
+    "domain": "venauniformy.pl",
+    "name": "Vena Uniformy",
+    "emails": [
+      "info@venauniformy.pl"
+    ],
+    "website": "https://venauniformy.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Uniforms",
+    "method": "known"
+  },
+  {
+    "domain": "kegel.pl",
+    "name": "Kegel BHP",
+    "emails": [
+      "odziez@kegel.pl"
+    ],
+    "website": "https://kegel.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "BHP workwear",
+    "method": "known"
+  },
+  {
+    "domain": "sas-oil.com.pl",
+    "name": "Sas Oil",
+    "emails": [
+      "wyszynski@sas-oil.com.pl"
+    ],
+    "website": "https://sas-oil.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Oil",
+    "method": "known"
+  },
+  {
+    "domain": "modini.pl",
+    "name": "Modini",
+    "emails": [
+      "modini@modini.pl"
+    ],
+    "website": "https://modini.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Leather shoes/accessories only, not apparel",
+    "method": "known"
+  },
+  {
+    "domain": "gondpol.pl",
+    "name": "Gondpol",
+    "emails": [
+      "biuro@gondpol.pl"
+    ],
+    "website": "https://gondpol.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Protective leather work gloves, not apparel",
+    "method": "known"
+  },
+  {
+    "domain": "marelplus.pl",
+    "name": "Marelplus",
+    "emails": [
+      "i.hajdukowicz@marelplus.pl"
+    ],
+    "website": "https://marelplus.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Protective leather work gloves",
+    "method": "known"
+  },
+  {
+    "domain": "gemre.com.pl",
+    "name": "Gemre",
+    "emails": [
+      "kontakt@gemre.com.pl"
+    ],
+    "website": "https://gemre.com.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Leather footwear; ramoneski listed as eko-skóra",
+    "method": "known"
+  },
+  {
+    "domain": "fitandchic.pl",
+    "name": "Fitandchic",
+    "emails": [
+      "sklep@fitandchic.pl"
+    ],
+    "website": "https://fitandchic.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Eco-leather / faux leather apparel only",
+    "method": "known"
+  },
+  {
+    "domain": "italiamoda.pl",
+    "name": "Italiamoda",
+    "emails": [
+      "info@italiamoda.pl"
+    ],
+    "website": "https://italiamoda.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Eco-leather (ekoskóra) only observed",
+    "method": "known"
+  },
+  {
+    "domain": "hurtownia-24.pl",
+    "name": "Hurtownia 24",
+    "emails": [
+      "info@hurtownia-24.pl"
+    ],
+    "website": "https://hurtownia-24.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Ramoneski are ekoskóra / faux",
+    "method": "known"
+  },
+  {
+    "domain": "lafei-nier.pl",
+    "name": "Lafei Nier",
+    "emails": [
+      "hurt@lafei-nier.pl",
+      "lafeinier@interia.pl"
+    ],
+    "website": "https://lafei-nier.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Cotton/denim fashion jackets, not leather apparel",
+    "method": "known"
+  },
+  {
+    "domain": "greywolf.pl",
+    "name": "Grey Wolf",
+    "emails": [
+      "biuro@greywolf.pl",
+      "greywolf@greywolf.pl",
+      "info@greywolf.pl",
+      "marketing@greywolf.pl"
+    ],
+    "website": "https://greywolf.pl",
+    "source": "domain",
+    "verdict": "exclude",
+    "reason": "Textile fashion; jackets polyester/acrylic, not leather",
+    "method": "known"
+  }
+]
