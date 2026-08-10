@@ -103,7 +103,7 @@ COMPANIES = [
     {
         "name": "Digel",
         "emails": ["digel@digel.pl"],
-        "note": "Official collection includes leather and suede outerwear (incl. suede jacket).",
+        "note": "Official Digel SS2026 collection introduces natural leather and suede outerwear (incl. suede jacket).",
         "website": "https://digel.pl",
     },
 ]
@@ -213,7 +213,7 @@ def build():
             ]
         )
 
-    table = Table(data, colWidths=[10 * mm, 40 * mm, 55 * mm, 70 * mm], repeatRows=1)
+    table = Table(data, colWidths=[8 * mm, 36 * mm, 62 * mm, 69 * mm], repeatRows=1)
     table.setStyle(
         TableStyle(
             [
