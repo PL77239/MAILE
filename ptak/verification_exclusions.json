@@ -1,0 +1,28 @@
+{
+  "criteria": "Natural leather apparel (clothing) currently in store/offer. Exclude underwear, socks, shirts-only, BHP/uniforms, eco/faux leather only, footwear/accessories only, and unverified free-mail contacts.",
+  "pass": "Continued deep verification after initial 9-company list (Aug 2026).",
+  "notable_exclusions": [
+    {"name": "Julimex / Eldar / Detex / Bielizna Ewa", "reason": "Underwear / lingerie"},
+    {"name": "Milena Skarpety", "reason": "Socks"},
+    {"name": "Extra/Fabian/Tudor/Jurmar Koszule, Hurt Koszul, Feniks, James Button", "reason": "Shirts specialists"},
+    {"name": "Kegel / Vena Uniformy / ICD / Max-El / Marelplus / Gondpol", "reason": "BHP, uniforms, medical, or protective leather gloves — not fashion leather apparel"},
+    {"name": "Greenpoint / Volcano / Cross Jeans / Quiosque / Reporter / Prosto / Numoco / Olavoga / Fit&Chic / Molly.pl / Getex / Hurtownia-24 / Italia Moda / Kartes Moda / WIBS (SOHO LEATHER)", "reason": "Eco-leather / PU / imitation only (or leather-look fabric; WIBS SOHO LEATHER = 72% viscose)"},
+    {"name": "Modini / Gemre / Ryłko", "reason": "Leather shoes / accessories / footwear — not apparel"},
+    {"name": "Lafei Nier / Grey Wolf", "reason": "Fashion jackets but cotton/polyester (not natural leather apparel)"},
+    {"name": "Solar", "reason": "No current natural leather apparel found in official shop (leather belts only / past secondhand listings)"},
+    {"name": "Matterhorn / Outlaw / Kurtka.com.pl / SAS-Oil / Pepco / KiK", "reason": "Outdoor textile, streetwear, promo tees, oil, or discount general merchandise"},
+    {"name": "Oksana Mukha / Pretty Women Dresses / Sukienkowo", "reason": "Bridal / dresses focus without leather apparel offer"},
+    {"name": "Free-mail contacts without clear company", "reason": "Could not reliably map to a leather-apparel company"}
+  ],
+  "qualified_confirmed_again": [
+    "Ochnik",
+    "Giacomo Conti",
+    "Taranko",
+    "Pawo",
+    "VRG / Vistula",
+    "Answear",
+    "Magda Butrym",
+    "Deni Cler",
+    "Digel"
+  ]
+}
