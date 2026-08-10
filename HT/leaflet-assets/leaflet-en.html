@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Heimtextil Uzbekistan — EN</title>
+<style>
+  @font-face {
+    font-family: "Montserrat";
+    src: url("fonts/Montserrat-Regular.ttf") format("truetype");
+    font-weight: 400;
+  }
+  @font-face {
+    font-family: "Montserrat";
+    src: url("fonts/Montserrat-Medium.ttf") format("truetype");
+    font-weight: 500;
+  }
+  @font-face {
+    font-family: "Montserrat";
+    src: url("fonts/Montserrat-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+  }
+  @font-face {
+    font-family: "Montserrat";
+    src: url("fonts/Montserrat-Bold.ttf") format("truetype");
+    font-weight: 700;
+  }
+  @font-face {
+    font-family: "Montserrat";
+    src: url("fonts/Montserrat-Italic.ttf") format("truetype");
+    font-weight: 400;
+    font-style: italic;
+  }
+  @font-face {
+    font-family: "Montserrat";
+    src: url("fonts/Montserrat-BoldItalic.ttf") format("truetype");
+    font-weight: 700;
+    font-style: italic;
+  }
+
+  :root {
+    --green: #98a201;
+    --green-deep: #7f8a00;
+    --green-mid: #a0aa01;
+    --orange: #ff8562;
+    --orange-deep: #fa876b;
+    --ink: #171515;
+    --muted: #2a2a2a;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1200px;
+    height: 1500px;
+    overflow: hidden;
+    background: #fff;
+    font-family: "Montserrat", sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .leaflet {
+    width: 1200px;
+    height: 1500px;
+    position: relative;
+    display: grid;
+    grid-template-rows: 560px 1fr 170px;
+    background: #fff;
+  }
+
+  .top {
+    position: relative;
+    overflow: hidden;
+    background: url("hero_bg.jpg") center/cover no-repeat;
+  }
+  .top::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(90deg, rgba(255,133,98,0.35) 0%, rgba(255,133,98,0.08) 28%, transparent 48%),
+      radial-gradient(circle at 78% 48%, rgba(0,0,0,0.18) 0%, transparent 42%),
+      linear-gradient(180deg, rgba(0,0,0,0.05), rgba(0,0,0,0.18));
+  }
+  .orange-bar {
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 92px;
+    background: var(--orange);
+    z-index: 2;
+  }
+  .brand-card {
+    position: absolute;
+    left: 128px;
+    top: 96px;
+    width: 500px;
+    background: var(--green);
+    color: #fff;
+    padding: 42px 44px 40px;
+    z-index: 3;
+    box-shadow: 0 18px 40px rgba(0,0,0,0.18);
+  }
+  .brand-card .logo-line {
+    font-size: 64px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    line-height: 0.95;
+    text-transform: lowercase;
+  }
+  .brand-card .country {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    line-height: 1.05;
+    margin-top: 2px;
+    text-transform: uppercase;
+  }
+  .brand-card .licensed {
+    margin-top: 14px;
+    font-size: 13px;
+    font-weight: 500;
+    opacity: 0.95;
+    letter-spacing: 0.2px;
+  }
+  .brand-card .date {
+    margin-top: 28px;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.15;
+  }
+  .brand-card .place {
+    margin-top: 8px;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+  .brand-card .venue {
+    margin-top: 2px;
+    font-size: 22px;
+    font-weight: 600;
+  }
+
+  .circle-main {
+    position: absolute;
+    right: 64px;
+    top: 78px;
+    width: 440px;
+    height: 440px;
+    border-radius: 50%;
+    background: url("circle_people.png") center/cover no-repeat;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.28);
+    z-index: 4;
+    border: 10px solid rgba(255,255,255,0.55);
+  }
+
+  .middle {
+    background: linear-gradient(180deg, var(--green-mid) 0%, var(--green) 100%);
+    padding: 58px 78px 40px;
+    position: relative;
+    z-index: 2;
+  }
+  .middle h1 {
+    font-size: 34px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.2;
+    max-width: 980px;
+  }
+  .middle .sub {
+    margin-top: 14px;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .middle ul {
+    margin: 28px 0 0 8px;
+    list-style: none;
+  }
+  .middle li {
+    position: relative;
+    padding-left: 28px;
+    font-size: 23px;
+    font-weight: 500;
+    line-height: 1.55;
+    color: var(--ink);
+  }
+  .middle li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--ink);
+  }
+  .cta {
+    margin-top: 34px;
+    font-size: 24px;
+    font-weight: 700;
+    font-style: italic;
+    color: var(--ink);
+  }
+  .offer {
+    margin-top: 8px;
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .contact-prompt {
+    margin-top: 28px;
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  .bottom {
+    position: relative;
+    background: #fff;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 0 78px;
+    overflow: hidden;
+    border-top: 1px solid rgba(0,0,0,0.06);
+  }
+  .urls {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.55;
+    color: var(--ink);
+    z-index: 2;
+  }
+  .contacts {
+    text-align: right;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.55;
+    color: var(--ink);
+    z-index: 2;
+    padding-right: 120px;
+  }
+  .circle-pattern {
+    position: absolute;
+    right: -40px;
+    bottom: -90px;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background: url("circle_pattern.png") center/cover no-repeat;
+    opacity: 0.95;
+    z-index: 1;
+  }
+</style>
+</head>
+<body>
+  <div class="leaflet">
+    <section class="top">
+      <div class="orange-bar"></div>
+      <div class="brand-card">
+        <div class="logo-line">heimtextil</div>
+        <div class="country">UZBEKISTAN</div>
+        <div class="licensed">licensed by Messe Frankfurt Exhibition GmbH</div>
+        <div class="date">12-14 October 2026</div>
+        <div class="place">Tashkent, Uzbekistan</div>
+        <div class="venue">Uzexpocenter</div>
+      </div>
+      <div class="circle-main" aria-hidden="true"></div>
+    </section>
+
+    <section class="middle">
+      <h1>heimtextil, <span class="em">texworld and apparel</span> sourcing <span class="em">Tashkent</span></h1>
+      <div class="sub">The largest B2B platform in Central Asia</div>
+      <ul>
+        <li>Fabrics and textile materials</li>
+        <li>Ready-to-wear and sportswear</li>
+        <li>Contract manufacturing (OEM/ODM)</li>
+      </ul>
+      <div class="cta">Take advantage of limited buyer packages:</div>
+      <div class="offer">free hotel, VIP status, and factory visits!</div>
+      <div class="contact-prompt">For more information, please contact:</div>
+    </section>
+
+    <section class="bottom">
+      <div class="urls">
+        www.heimtextil.uz<br />
+        www.texworld-apparel.uz
+      </div>
+      <div class="contacts">
+        info@poland-importers.com<br />
+        +48 601 080 490
+      </div>
+      <div class="circle-pattern" aria-hidden="true"></div>
+    </section>
+  </div>
+</body>
+</html>
